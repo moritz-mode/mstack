@@ -40,4 +40,18 @@ When a skill names a context file, read it only in the indicated personal, organ
 - [reflect](.agents/skills/reflect/SKILL.md) — Learn from mistakes in a past run.
 - [tune](.agents/skills/tune/SKILL.md) — Improve the agent's instructions, skills or tools.
 
+## Skill conventions
+
+### Naming
+
+I use one short, lowercase English verb that tells the agent what to do. Pick a precise, everyday word, not a topic or role. `teach`, not `learn`: the agent teaches, the user learns. `pr` is the exception.
+
+The command, folder and frontmatter `name` all match.
+
+### When to use
+
+The `description` names the situation that calls for the skill, not the steps it follows. Mention the nearest alternative only if the two are easy to confuse.
+
+---
+
 Inspiration for `recap` and `resume`: [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills). For `show`: [HumanLayer](https://www.humanlayer.com/blog/show-me-skill).
