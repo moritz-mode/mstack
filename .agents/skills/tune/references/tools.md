@@ -1,13 +1,17 @@
-# Make a call easy to get right
+# Tools
 
-Replay the first failed interaction with harmless inputs. Fix the point where the agent first had to guess.
-
-**Finding the action.** Can someone distinguish reading, previewing and applying a change from the names alone? Use one term for the same object across actions.
-
-**Supplying inputs.** Carry an unambiguous identifier from lookup to the next call. Reject incompatible inputs before doing work. A refusal should distinguish missing access from an invalid request without exposing private data.
-
-**Interpreting results.** Distinguish no matches from an incomplete search. Return enough to choose the next step, including how to get the next page or inspect one record.
-
-**Knowing whether it worked.** Separate acceptance from completion. After an interrupted write, provide a way to check its outcome before retrying. Enforce permissions and duplicate protection where the action happens.
-
-Test a success, an empty result and a failure. Can the agent tell what changed and whether another attempt is safe?
+- **Slim, searchable catalog.** Keep tool definitions minimal and discoverable
+  so baseline context stays small and agents pull schemas only when needed.
+- **Freedom for open goals.** Give agents the tools they may need for open
+  goals; enforce hard boundaries in code and permissions instead of starving
+  the toolkit.
+- **Trained patterns.** Prefer interfaces models already know deeply—
+  TypeScript, bash, SQL, standard CLIs—over bespoke mini-languages.
+- **API-like naming.** Use clear, predictable, API-style names and shapes so
+  models call tools right on the first try without recipes.
+- **Compact outputs.** Return bounded summaries with handles to drill in
+  instead of raw dumps so tool responses protect the smart zone.
+- **Actionable errors.** Say what failed and what a valid next call looks like
+  so the agent self-corrects in one turn instead of guessing.
+- **Self-verification.** Expose cheap, objective checks (dry-runs, queries,
+  tests, renders) so agents verify their own work before finishing.

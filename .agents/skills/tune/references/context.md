@@ -1,10 +1,11 @@
-# Find the missing fact
+# Context
 
-Reconstruct what was visible just before the error. Find the decisive fact and follow it into the run.
-
-- **Never loaded:** make it discoverable from the task description. Test the words a user actually types, including a nearby request that should go elsewhere.
-- **Loaded but buried:** replace the dump with an index or a short result that leads back to the original. Keep exceptions beside the decision they qualify.
-- **Lost in a handoff:** pass the current goal, latest correction, constraints, evidence and unresolved question. Keep a route back to the original request.
-- **Outdated:** separate durable rules from changing state. Recheck the state where it affects the choice.
-
-Separate investigations when each can finish without seeing the other's intermediate work. Keep a tightly coupled decision together. Compare the next run at the same decision point: did it find and use the fact without being told the answer?
+- **One task per agent.** Separate tasks deserve their own agent; isolating
+  one clear objective per run consistently beats packing multiple jobs into one
+  context.
+- **Smart zone.** Keep context per task low—load bounded slices on demand
+  instead of dumping whole documents, logs, or catalogs upfront, and hand
+  subagents clean, self-contained briefs.
+- **Stable prefix.** Keep static instructions and tool definitions fixed at the
+  front and append dynamic state at the end so prompt caching stays intact and
+  cost and latency stay low.

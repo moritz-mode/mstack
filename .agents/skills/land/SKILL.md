@@ -1,14 +1,65 @@
 ---
 name: land
-description: Merge a specific pull request only with explicit authorization, then verify what reached the target branch and any automatic release.
+description: "Land a PR on main: prepare it, pass the merge gate, merge, and confirm the release holds. Use on the user's go to merge, ship, or land."
+argument-hint: "PR number"
 ---
 
-# Land
+Check the target repository’s `AGENTS.md` for landing instructions when available. Verify what merging to `main` releases and which protections apply. Local guidance does not grant approval.
 
-Identify the exact change the user authorized, its destination and what a merge triggers. A passing build or a request for a readiness check isn't approval. If scope, authority or release impact is unclear, report readiness and stop.
+## Intent
 
-Inspect the final diff. Verify the target is healthy, required checks and reviews cover this head, and no conflicts, holds or unresolved blockers remain. Don't bypass protections. If the change has moved beyond the approval, get a new decision.
+Ship an approved PR to `main` cleanly and quickly—fixing real
+blockers without stalling on nits—and confirm production holds.
 
-Use the project's merge method with a guard that rejects a different head commit. If you can't pin the reviewed revision, hand off the merge. If the guard trips, recheck the new revision before proceeding.
+## Limits
 
-Confirm the resulting commit on the target. If deployment follows automatically, look for that revision in the running release and check the affected behavior without writing data. Report merged, deployed and verified separately. If something fails, give the evidence and the safest recovery option. Don't start a separate rollout or rollback without permission.
+- **A go covers the work it was given for:** one PR, a named series, or a
+  whole plan. Land each of its PRs when the gate
+  passes and never re-ask per PR. Without a go, ask once for all the work
+  that remains.
+- **Pause only on surprises.** Stop and ask (change, risk, recommendation)
+  only when landing uncovers unapproved risk: broad production-data or
+  migration impact, a conflict resolution or rollout cleanup that drops or
+  reverts a recent human-directed change, or an open product or reviewer
+  decision.
+- **Stop the line on a red `main`.** Never merge over a failing latest
+  completed CI run on `main`, a failed production deploy, or an unhealthy
+  production health endpoint.
+- **No production writes** during post-deploy verification without approval.
+
+## How a PR lands
+
+1. **Ready the PR.** Bring it to the `pr` skill standard (open one if none
+   exists and you are authorized, refresh body/evidence, and finish babysit rounds on required checks).
+   Wait for them to settle as `pr` describes. Fix real blockers
+   (bugs, data or security risk, red required checks, open human requests)
+   bundled in one commit and push. Nits do not block landing or justify
+   another CI round: leave a brief reasoned reply (or a Linear follow-up link
+   when worth tracking) and resolve addressed bot threads yourself.
+2. **Merge `main` only when needed.** Merge `origin/main` in only on conflict
+   or overlapping changes. Never force-push when squash-merging; a needless
+   merge only restarts CI. On conflicts, keep both intents; where they exclude
+   each other, stop and ask before discarding either change.
+3. **Gate and merge.** Once checks have settled, run the repository’s merge gate if present. Only proceed if it passes. Confirm the PR is open and ready, required checks passed on
+   the head SHA, no conflict exists, and `main` is green. Read the final diff
+   if fixes or merges changed it, then run
+   the approved merge method pinned to the reviewed head (for squash on GitHub,
+   `gh pr merge <number> --squash --match-head-commit <sha>`). Confirm linked `Closes` issues reached Done.
+4. **Verify the release (scaled to risk).**
+   - **No production app code changed** (docs, skills, tests, or CI scripts
+     only; deploy skipped or runtime unaffected): done after merge and issue
+     check.
+   - **Standard app PR:** confirm production serves the merge commit or a
+     newer descendant. Wait for the deploy and its release gate, then check production health. On a
+     failure, give the owner the actual error; unconfirmed is not necessarily
+     unpromoted. Re-post, rerun, or promote by hand only on explicit approval.
+   - **Production-risk PR** (has a `## Rollout` section, or touches
+     migrations, auth, billing, workflows, or core calculations): also inspect
+     recent production errors, run the read-only rollout or user-path check
+     and report the verification safely on the PR if authorized.
+
+## Done
+
+The PR is merged on a gated head, linked issues reflect it, and—where
+production deployed—the release holds (or the user has evidence and a revert
+recommendation). Report concisely what landed.
