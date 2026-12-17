@@ -9,7 +9,7 @@
 ### Catch up
 
 - See what’s done and what’s open → [recap](.agents/skills/recap/SKILL.md)
-- Pick up where you or a teammate left off → [resume](.agents/skills/resume/SKILL.md)
+- Take over and keep going → [resume](.agents/skills/resume/SKILL.md)
 
 ### Plan work
 
@@ -26,7 +26,7 @@
 ### Get feedback
 
 - Get honest feedback → [challenge](.agents/skills/challenge/SKILL.md)
-- Get fresh ideas and perspectives → [consult](.agents/skills/consult/SKILL.md)
+- Get independent advice and fresh ideas → [consult](.agents/skills/consult/SKILL.md)
 
 ### Decide
 
