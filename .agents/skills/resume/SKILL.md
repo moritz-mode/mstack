@@ -11,4 +11,4 @@ Inspect the current base, local edits and any open work on the same problem. Che
 
 Continue from the existing work where safe. Keep contributors' commits and attribution intact. Don't overwrite uncommitted edits or start a competing change. If the approach has gone stale, keep the useful parts and explain any change of direction that needs a decision.
 
-Finish the authorized part. Verify the combined result against the latest request, including the parts you inherited. Report what was already there, what you added, what passed and what's left. Taking over doesn't give you permission to publish, close, merge or rewrite history.
+Verify the combined result against the latest request, including the parts you inherited. Report what was already there, what you added, what passed and what's left. Taking over doesn't give you permission to publish, close, merge or rewrite history.

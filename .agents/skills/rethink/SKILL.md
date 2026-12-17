@@ -12,3 +12,5 @@ Describe what the person needs to accomplish without naming the current solution
 Show materially different ways forward. Walk through what the person would actually do in each, why it could work and which trade-off matters most. Drop cosmetic variants. If only one new direction genuinely fits, show it alone.
 
 Weigh the cost of switching and recommend a direction. Staying put can be the right call. Before a costly switch, suggest the smallest test that could change your mind. Stop at the recommendation unless asked to act.
+
+If the approach is settled but the scope isn't, suggest [contrast](../contrast/SKILL.md) to compare a small fix with a redesign.
