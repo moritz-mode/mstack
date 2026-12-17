@@ -9,7 +9,7 @@
 ### Catch up
 
 - See what’s done and what’s open → [recap](.agents/skills/recap/SKILL.md)
-- Pick up where you left off → [resume](.agents/skills/resume/SKILL.md)
+- Pick up where you or a teammate left off → [resume](.agents/skills/resume/SKILL.md)
 
 ### Plan work
 
