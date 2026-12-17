@@ -4,38 +4,41 @@ Skills explain why a task matters and how to approach it. Local Markdown files d
 
 When a skill names a context file, read it only in the indicated personal, organization or project location if authorized. Keep private details out of this public repo.
 
-## Pick up work
+## Get oriented
 
 - [recap](.agents/skills/recap/SKILL.md) — Check what still needs attention without changing anything.
 - [resume](.agents/skills/resume/SKILL.md) — Continue authorized work without overwriting earlier contributions.
-
-## Investigate and compare
-
-- [sharpen](.agents/skills/sharpen/SKILL.md) — Find the central point or question in a tangled thought.
+- [prepare](.agents/skills/prepare/SKILL.md) — Identify commitments, risks and decisions ahead of an event or deadline.
 - [research](.agents/skills/research/SKILL.md) — Answer a question with evidence from multiple sources.
 - [triage](.agents/skills/triage/SKILL.md) — Assess a report using the project's `TRIAGE.md`.
-- [show](.agents/skills/show/SKILL.md) — Explain a flow or change visually.
-- [contrast](.agents/skills/contrast/SKILL.md) — Compare a minimal fix with a redesign.
+
+## Choose a direction
+
+- [sharpen](.agents/skills/sharpen/SKILL.md) — Find the central point or question in a tangled thought.
 - [rethink](.agents/skills/rethink/SKILL.md) — Challenge assumptions and explore different ways to reach the goal.
+- [contrast](.agents/skills/contrast/SKILL.md) — Compare a minimal fix with a redesign.
 - [consult](.agents/skills/consult/SKILL.md) — Seek a second opinion on a decision.
-
-## Build and ship
-
 - [design](.agents/skills/design/SKILL.md) — Turn an open question into a testable plan.
+
+## Build and refine
+
 - [implement](.agents/skills/implement/SKILL.md) — Build and verify an agreed change.
 - [iterate](.agents/skills/iterate/SKILL.md) — Refine a result through short feedback rounds.
 - [prune](.agents/skills/prune/SKILL.md) — Simplify code, interfaces or text while preserving what matters.
+
+## Review and ship
+
 - [review](.agents/skills/review/SKILL.md) — Check a change for defects and missed requirements.
 - [pr](.agents/skills/pr/SKILL.md) — Open or update a pull request without merging.
 - [land](.agents/skills/land/SKILL.md) — Merge with explicit approval and verify the result.
 
-## Prepare and communicate
+## Explain and communicate
 
-- [prepare](.agents/skills/prepare/SKILL.md) — Identify commitments, risks and decisions ahead of an event or deadline.
+- [show](.agents/skills/show/SKILL.md) — Explain a flow or change visually.
 - [write](.agents/skills/write/SKILL.md) — Draft a message in your voice for its intended audience.
 - [teach](.agents/skills/teach/SKILL.md) — Set a learning goal, demonstrate one move and coach the first attempt.
 
-## Improve future runs
+## Improve agent work
 
 - [pick](.agents/skills/pick/SKILL.md) — Choose a model for the task, constraints and budget.
 - [reflect](.agents/skills/reflect/SKILL.md) — Learn from mistakes in a past run.
