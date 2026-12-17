@@ -25,7 +25,7 @@ Work in rounds once the required checks and reviews report on the head commit â€
 
 1. **Inspect:** Check failing checks (`gh pr checks`), unanswered review threads, and conflicts (report them).
 2. **Triage red checks:** If the failure is unrelated, rerun once only if authorized; a second failure or unexplained red check is **handed off**, never called green. For failures caused by the change, read failing logs, reproduce locally, and fix the root cause.
-3. **Answer reviews:** Verify every comment against code first (bots can be wrong). Fix the class of bug, reply with evidence if disagreeing, or link a follow-up. Escalate spec/approach changes to the user with your recommendation.
+3. **Answer reviews:** Verify every comment against code first (bots can be wrong). Fix the class of bug, reply with evidence if disagreeing, or link a follow-up. Resolve implementation feedback yourself. If a reviewer proposes changing the agreed outcome or taking on new risk, explain the trade-off and recommend a course of action before proceeding.
 4. **Bundle & wait:** If fixes are needed, push one conventional commit per round, reply `Fixed in <sha>: <how>` on each addressed thread, refresh the PR body, and wait. On GitHub, use `gh pr checks <number> --watch` where appropriate.
 
 **GitHub quota is shared:** before looping over runs or PRs state the call budget and fetch jobs once per run.
