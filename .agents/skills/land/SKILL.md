@@ -17,6 +17,7 @@ blockers without stalling on nits—and confirm production holds.
   whole plan. “Land all” and “land all changes” cover [all actionable work in the thread up to that message](../implement/SKILL.md#thread-wide-scope), not just the last PR. Land each of its PRs when the gate
   passes and never re-ask per PR. Without a go, ask once for all the work
   that remains.
+- **`land cutover`** follows the [migration and removal checks](../clean/references/code.md#cutover). Approval for the named series covers both PRs; approval for one covers only that PR. Apply the repository’s gates to each.
 - **Pause only on surprises.** Stop and ask (change, risk, recommendation)
   only when landing uncovers unapproved risk: broad production-data or
   migration impact, a conflict resolution or rollout cleanup that drops or
