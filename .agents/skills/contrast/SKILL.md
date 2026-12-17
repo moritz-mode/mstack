@@ -5,7 +5,7 @@ description: Use when the user wants to compare a minimal fix with a full redesi
 
 # Contrast
 
-**Intent.** Most proposals land in a muddy middle: bigger than the problem needs, smaller than the right answer. Whoever decides then cannot see what the cheap fix gives up or what the full solution buys. Contrast shows both ends. Two subagents on the same model get the same problem at the same time, as in `consult`, but each with one brief:
+**Intent.** Most proposals land in a muddy middle: bigger than the problem needs, smaller than the right answer. Whoever decides then cannot see what the cheap fix gives up or what the full solution buys. Contrast shows both ends. Two subagents on the same model get the same problem at the same time, each with one brief:
 
 - **Min:** the smallest, most elegant solution. The least change that really solves the problem; a deleted line beats an added one. It says plainly what it leaves unsolved.
 - **Max:** the best possible solution, as if work, refactor size, and migration cost did not exist. What the problem deserves when done right, and what else that would fix on the way.
@@ -23,7 +23,7 @@ Each side gets the problem, the goal, the constraints, and the facts and files i
 - One round. Do not ask again until an answer agrees with you.
 - A question about what the user wants goes to the user, not into a round.
 
-**Facts** — see `consult` and `tune` ([models.md](../tune/references/models.md)) as newer models ship.
+**Model selection**
 
-- Model: the one the user names; otherwise pick a strong available model. Multiple named models mean one pair per named model.
+- Use the model the user names; otherwise use [pick](../pick/SKILL.md). Keep both briefs on the same model. Multiple named models mean one pair per named model.
 - Subagents that only read can, if authorized, share your machine and see your working tree as it stands.

@@ -25,7 +25,7 @@ You hold an independent opinion and have acted on it: your answer or plan states
 
 ## Facts
 
-See `tune` ([models.md](../tune/references/models.md)) as newer generations ship.
+Use [pick](../pick/SKILL.md) to choose an independent reviewer.
 
 - **Different-family rule:** Pick a strong model from a *different* lab than your own thread. If no authorized independent reviewer is available, say so rather than claiming a second opinion.
 - **Machine:** Read-only reviewers can share your working tree when authorized.
