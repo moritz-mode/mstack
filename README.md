@@ -6,6 +6,8 @@ Here's how I'd use the skills on that problem. Pick the one that answers your qu
 
 | Skill | What I'd ask |
 | --- | --- |
+| [catch-up](skills/catch-up/SKILL.md) | We looked at this last month. Is it still a problem? |
+| [takeover](skills/takeover/SKILL.md) | Pick up the existing fix and finish the offline test. Keep the other changes intact. |
 | [research](skills/research/SKILL.md) | Can an old laptop actually bring a note back? Find the write that does it. |
 | [show-me](skills/show-me/SKILL.md) | Put the phone, server and laptop side by side. Where do they disagree? |
 | [min-max](skills/min-max/SKILL.md) | Compare a fix we could make today with the sync design we'd choose from scratch. |
@@ -20,6 +22,8 @@ Here's how I'd use the skills on that problem. Pick the one that answers your qu
 | [working-with-agents](skills/working-with-agents/SKILL.md) | Make the offline test easy for the next agent to find. What instructions can we delete? |
 
 I use **min-max** to see how far apart the options are, **oracle** to challenge an assumption, and **design** to pick a behavior. If I need to see it to decide, I **iterate**. Once I can say what should pass, I **implement**.
+
+Coming back after a break? **catch-up** gives you a read-only verdict. **takeover** picks up the work you asked to continue.
 
 ## Install one or all
 
@@ -39,3 +43,5 @@ done
 An existing folder gets a `mkdir` error and stays untouched. No package manager or plugins required. Reload your agent's skills, then try `/review` if it supports slash commands. Otherwise ask by name or give it the relevant `SKILL.md` directly.
 
 Each skill works on its own. A second model helps with independent advice; without one you can still get a self-check. No browser? Ask for a state table instead of a screenshot. The files grant no access or permission. A review doesn't post comments, a PR stops before merge, and landing needs explicit approval.
+
+Inspiration for `catch-up` and `takeover`: [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills).
