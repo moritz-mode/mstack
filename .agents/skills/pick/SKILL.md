@@ -14,6 +14,6 @@ What matters most for this task, and what would a mistake cost? Start with model
 - **Review and triage:** GPT Sol for speed, GPT 6.3 Astra for the hardest bugs and deep reviews.
 - **Architecture and planning:** Claude Fable for hard judgment, Claude Opus for planning, Gemini Neon for a second opinion.
 
-Use the [six criteria](references/models.md) to weigh the options available today. Current constraints, deadlines and verified rates take precedence over the snapshot.
+Use the [six criteria](references/models.md) to weigh the options available today. Current constraints and deadlines take precedence over the snapshot.
 
-Recommend a model and name the trade-off that decided it. Count retries and review time against the budget. If the options or evidence are missing, describe the profile you need instead of inventing a model or benchmark. A recommendation doesn't authorize settings changes.
+Recommend a model and name the trade-off that decided it. If the options or evidence are missing, describe the profile you need instead of inventing a model or benchmark. A recommendation doesn't authorize settings changes.

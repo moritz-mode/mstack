@@ -10,7 +10,6 @@ every task, so pick the stat profile that fits the job.
   finished.
 - **Wisdom & Taste.** Knowing when to act, ask, verify, change course, or stop—
   plus aesthetics, emotion, and craft where judgment matters.
-- **Cost.** Total cost per finished task (token efficiency, turns, price per M
-  tokens).
+- **Cost.** Estimate cost per completed task from current token rates and typical token use, including retries, corrections and verification. Flag unknowns.
 - **Speed.** Wall-clock time to completion (token efficiency, turns, latency,
   tokens per minute).
