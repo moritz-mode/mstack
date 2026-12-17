@@ -6,20 +6,20 @@ Here's how I'd use the skills on that problem. Pick the one that answers your qu
 
 | Skill | What I'd ask |
 | --- | --- |
-| [catch-up](skills/catch-up/SKILL.md) | We looked at this last month. Is it still a problem? |
-| [takeover](skills/takeover/SKILL.md) | Pick up the existing fix and finish the offline test. Keep the other changes intact. |
-| [research](skills/research/SKILL.md) | Can an old laptop actually bring a note back? Find the write that does it. |
-| [show-me](skills/show-me/SKILL.md) | Put the phone, server and laptop side by side. Where do they disagree? |
-| [min-max](skills/min-max/SKILL.md) | Compare a fix we could make today with the sync design we'd choose from scratch. |
-| [oracle](skills/oracle/SKILL.md) | Get a fresh opinion on whether we can ever forget a deletion. |
-| [design](skills/design/SKILL.md) | Decide what happens if I edited the note offline. Give me examples I can test. |
-| [iterate](skills/iterate/SKILL.md) | Try a quieter way to offer recovery. Show me the same conflict each time. |
-| [implement](skills/implement/SKILL.md) | Keep the offline edit in recovery without restoring the deleted note. Prove it survives a restart. |
-| [review](skills/review/SKILL.md) | Check whether an older client can still undo the fix. |
-| [pr](skills/pr/SKILL.md) | Open a pull request with the two-device repro and work through the feedback. Leave it open. |
-| [land](skills/land/SKILL.md) | Merge the approved sync PR if the checks pass. Tell me which build is live. |
-| [retro](skills/retro/SKILL.md) | Why did we spend an hour testing with two devices that were both online? |
-| [working-with-agents](skills/working-with-agents/SKILL.md) | Make the offline test easy for the next agent to find. What instructions can we delete? |
+| [catch-up](.agents/skills/catch-up/SKILL.md) | We looked at this last month. Is it still a problem? |
+| [takeover](.agents/skills/takeover/SKILL.md) | Pick up the existing fix and finish the offline test. Keep the other changes intact. |
+| [research](.agents/skills/research/SKILL.md) | Can an old laptop actually bring a note back? Find the write that does it. |
+| [show-me](.agents/skills/show-me/SKILL.md) | Put the phone, server and laptop side by side. Where do they disagree? |
+| [min-max](.agents/skills/min-max/SKILL.md) | Compare a fix we could make today with the sync design we'd choose from scratch. |
+| [oracle](.agents/skills/oracle/SKILL.md) | Get a fresh opinion on whether we can ever forget a deletion. |
+| [design](.agents/skills/design/SKILL.md) | Decide what happens if I edited the note offline. Give me examples I can test. |
+| [iterate](.agents/skills/iterate/SKILL.md) | Try a quieter way to offer recovery. Show me the same conflict each time. |
+| [implement](.agents/skills/implement/SKILL.md) | Keep the offline edit in recovery without restoring the deleted note. Prove it survives a restart. |
+| [review](.agents/skills/review/SKILL.md) | Check whether an older client can still undo the fix. |
+| [pr](.agents/skills/pr/SKILL.md) | Open a pull request with the two-device repro and work through the feedback. Leave it open. |
+| [land](.agents/skills/land/SKILL.md) | Merge the approved sync PR if the checks pass. Tell me which build is live. |
+| [retro](.agents/skills/retro/SKILL.md) | Why did we spend an hour testing with two devices that were both online? |
+| [working-with-agents](.agents/skills/working-with-agents/SKILL.md) | Make the offline test easy for the next agent to find. What instructions can we delete? |
 
 I use **min-max** to see how far apart the options are, **oracle** to challenge an assumption, and **design** to pick a behavior. If I need to see it to decide, I **iterate**. Once I can say what should pass, I **implement**.
 
@@ -27,12 +27,12 @@ Coming back after a break? **catch-up** gives you a read-only verdict. **takeove
 
 ## Install one or all
 
-Download and unpack this repo. From its root, in a POSIX shell, set `dest` to a skills directory your agent reads. This example installs only `review`. For all of them, replace `skills/review` in the loop with `skills/*`.
+Download and unpack this repo. From its root, in a POSIX shell, set `dest` to a skills directory your agent reads. This example installs only `review`. For all of them, replace `.agents/skills/review` in the loop with `.agents/skills/*`.
 
 ```sh
 dest="$HOME/.agents/skills"
 mkdir -p "$dest" &&
-for src in skills/review; do
+for src in .agents/skills/review; do
   target="$dest/${src##*/}"
   if mkdir "$target"; then
     cp "$src/SKILL.md" "$target/"
