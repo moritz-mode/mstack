@@ -2,26 +2,28 @@
 
 25 skills for AI coding agents. Skills explain **why and how**; local Markdown says **what applies**: facts, rules and sources.
 
+**Optional:** Set up or update your context files → [configure](.agents/skills/configure/SKILL.md)
+
 ## What do you need help with?
 
 ### Find a direction
 
 - Clarify the real question → [sharpen](.agents/skills/sharpen/SKILL.md)
 - Turn a clear goal into a testable plan → [design](.agents/skills/design/SKILL.md)
-- Question the approach from scratch → [rethink](.agents/skills/rethink/SKILL.md)
-- Improve clarity within the chosen approach → [clean](.agents/skills/clean/SKILL.md)
-- Compare minimal and ambitious solutions → [contrast](.agents/skills/contrast/SKILL.md)
+- Explore how you’d solve the problem from scratch → [rethink](.agents/skills/rethink/SKILL.md)
+- See how to simplify what you have without a redesign → [clean](.agents/skills/clean/SKILL.md)
+- Compare the simplest solution with a more ambitious one → [contrast](.agents/skills/contrast/SKILL.md)
 - Get honest feedback on existing work or ideas → [challenge](.agents/skills/challenge/SKILL.md)
 - Get an independent second opinion → [consult](.agents/skills/consult/SKILL.md)
 
 ### Get your bearings
 
-- See where work stands without acting → [recap](.agents/skills/recap/SKILL.md)
-- Continue authorized work without overwriting prior work → [resume](.agents/skills/resume/SKILL.md)
-- Spot risks and commitments before an event → [prepare](.agents/skills/prepare/SKILL.md)
-- Give loose ends worth tracking a home → [organize](.agents/skills/organize/SKILL.md)
+- Catch up on what’s done and what’s still open → [recap](.agents/skills/recap/SKILL.md)
+- Pick up where you left off → [resume](.agents/skills/resume/SKILL.md)
+- See what needs your attention before a meeting or deadline → [prepare](.agents/skills/prepare/SKILL.md)
+- Decide which follow-ups to track and where → [organize](.agents/skills/organize/SKILL.md)
 - Answer a question from multiple sources → [research](.agents/skills/research/SKILL.md)
-- Assess a report with the project’s `TRIAGE.md` → [triage](.agents/skills/triage/SKILL.md)
+- Find out what went wrong and how urgent it is → [triage](.agents/skills/triage/SKILL.md)
 
 ### Get a change across the line
 
@@ -31,17 +33,16 @@
 
 “All” covers actionable work discussed in this thread so far; the verb sets where to stop.
 
-- See work across owners through to one verified result → [coordinate](.agents/skills/coordinate/SKILL.md)
-- Refine a result through feedback → [iterate](.agents/skills/iterate/SKILL.md)
+- Bring a team’s work together and check the result → [coordinate](.agents/skills/coordinate/SKILL.md)
+- Try a change and refine it with feedback → [iterate](.agents/skills/iterate/SKILL.md)
 
 ### Communicate and improve how you work
 
 - Explain a change or flow visually → [show](.agents/skills/show/SKILL.md)
-- Draft a message in your voice for its audience → [write](.agents/skills/write/SKILL.md)
-- Demonstrate a move and coach the first attempt → [teach](.agents/skills/teach/SKILL.md)
-- Set up or update local context files → [configure](.agents/skills/configure/SKILL.md)
+- Draft a message in your own voice → [write](.agents/skills/write/SKILL.md)
+- Learn by example and try it yourself → [teach](.agents/skills/teach/SKILL.md)
 - Choose a model for the task and budget → [pick](.agents/skills/pick/SKILL.md)
-- Learn from a past run → [reflect](.agents/skills/reflect/SKILL.md)
+- Figure out what to do differently next time → [reflect](.agents/skills/reflect/SKILL.md)
 - Improve the agent’s instructions, skills or tools → [tune](.agents/skills/tune/SKILL.md)
 
 ---
