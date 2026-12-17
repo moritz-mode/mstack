@@ -28,6 +28,7 @@ My skills for coding agents. Use them individually or together.
 
 - [prepare](.agents/skills/prepare/SKILL.md) — Identify commitments, risks and decisions ahead of an event or deadline.
 - [write](.agents/skills/write/SKILL.md) — Draft a message in your voice for its intended audience.
+- [prune](.agents/skills/prune/SKILL.md) — Rethink a page, message or flow to make the user's task simpler.
 
 ## Improve future runs
 
