@@ -9,6 +9,7 @@ When a skill names a context file, read it only in the indicated personal, organ
 - [recap](.agents/skills/recap/SKILL.md) — Check what still needs attention without changing anything.
 - [resume](.agents/skills/resume/SKILL.md) — Continue authorized work without overwriting earlier contributions.
 - [prepare](.agents/skills/prepare/SKILL.md) — Identify commitments, risks and decisions ahead of an event or deadline.
+- [organize](.agents/skills/organize/SKILL.md) — Decide which loose ends to track and give each one a home.
 - [research](.agents/skills/research/SKILL.md) — Answer a question with evidence from multiple sources.
 - [triage](.agents/skills/triage/SKILL.md) — Assess a report using the project's `TRIAGE.md`.
 
@@ -22,6 +23,7 @@ When a skill names a context file, read it only in the indicated personal, organ
 
 ## Build and refine
 
+- [coordinate](.agents/skills/coordinate/SKILL.md) — Bring work across people or agents to one verified outcome.
 - [implement](.agents/skills/implement/SKILL.md) — Build and verify an agreed change.
 - [iterate](.agents/skills/iterate/SKILL.md) — Refine a result through short feedback rounds.
 - [prune](.agents/skills/prune/SKILL.md) — Simplify code, interfaces or text while preserving what matters.

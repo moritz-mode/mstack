@@ -13,6 +13,7 @@ Follow the relevant skill’s current instructions. These are starting points, n
 
 - Personal Drive: `WRITE.md` for [writing voice and examples](../write/SKILL.md).
 - Organization Drive: `PREPARE.md` for [briefing sources](../prepare/SKILL.md).
+- Organization Drive root: `COORDINATE.md` for [role boundaries](../coordinate/SKILL.md), `ORGANIZE.md` for [where work goes](../organize/SKILL.md). These guides grant no permissions.
 - Target repository root: `TRIAGE.md` for [diagnosis and routing](../triage/SKILL.md), `TUNE.md` for [agent internals](../tune/SKILL.md).
 - Reuse the repository’s `AGENTS.md` for [working conventions](../implement/SKILL.md) and `.github/PULL_REQUEST_TEMPLATE.md` for [PR structure](../pr/SKILL.md).
 
