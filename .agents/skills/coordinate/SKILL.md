@@ -1,0 +1,31 @@
+---
+name: coordinate
+description: Use when work across people or agents needs one owner to see it through.
+---
+
+# Coordinate
+
+What should be true for the user when everyone is done? Keep one person or agent accountable for checking that outcome. A handoff is not proof that the work is done.
+
+## Divide the work
+
+Check who’s already working on the problem and what the user decided most recently. Active owners keep work they already hold. Never silently revert a recent human-directed change.
+
+Split only work that can proceed independently. Give each owner the outcome, constraints, evidence to bring back and what others depend on. If two changes need the same decision, settle it once before they diverge.
+
+## Bring it back together
+
+Check the result where the pieces meet. If one owner exports a file and another imports it, try importing the actual export. Two passing tests on different samples won’t tell you whether it works.
+
+Resolve what you can from evidence. Bring the user only unresolved trade-offs or blockers, with your recommendation. Before asking, check for an open request for the same action. Give that owner any new evidence instead of asking twice. Never delay an urgent warning for this.
+
+A go covers only the action it names. Approval to merge isn’t approval to change live data. Coordination grants no permission to delegate, post, merge or access production.
+
+## When relevant
+
+For local roles and boundaries, consult `COORDINATE.md` at the root of the organization’s Drive only if available and authorized. It grants no permissions.
+
+- [Improvements](references/improvements.md) — the goal is clear but the work is open-ended.
+- [Directed work](references/directed.md) — someone else steers the outcome.
+- [Signals](references/signals.md) — several reports may describe one problem.
+- [Inbox](references/inbox.md) — a conversation needs follow-through.
