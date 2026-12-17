@@ -1,20 +1,20 @@
 ---
 name: contrast
-description: Use when the user wants to compare a minimal fix with a full redesign.
+description: Use when the user wants to compare the smallest complete solution with the most ambitious useful one.
 ---
 
 # Contrast
 
-**Intent.** Most proposals land in a muddy middle: bigger than the problem needs, smaller than the right answer. Whoever decides then cannot see what the cheap fix gives up or what the full solution buys. Contrast shows both ends. Two subagents on the same model get the same problem at the same time, each with one brief:
+**Intent.** Most proposals land in a muddy middle: bigger than the problem needs, smaller than the right answer. Contrast shows both ends. Give two independent subagents on the same model the same desired outcome and hard constraints at the same time. Both use [rethink](../rethink/SKILL.md) to start from scratch, each with one brief:
 
-- **Min:** the smallest, most elegant solution. The least change that really solves the problem; a deleted line beats an added one. It says plainly what it leaves unsolved.
-- **Max:** the best possible solution, as if work, refactor size, and migration cost did not exist. What the problem deserves when done right, and what else that would fix on the way.
+- **Min:** What is the smallest complete solution, not the smallest patch? Removing a step or building nothing may solve the problem. Say plainly what it leaves out.
+- **Max:** What is the most ambitious useful solution if the existing design and migration cost don’t constrain you? Show what each extra capability buys for the same goal.
 
 The same model answers both, so the difference between the answers comes from the brief and not from the model. If subagents are unavailable, develop both briefs separately and disclose that they were not independent.
 
 **Done.** The user, or you, can choose between two concrete solutions, shown side by side the way the `show` skill shows things: the same view for both ends (a diff, a file tree, a component tree, a mockup, whichever fits the topic), so the eye compares shape with shape, and under it one short table with what each changes, what each costs, and what each leaves open. Little prose around it. Then your own call: min, max, or min now with the named step towards max, and why. Often the best answer is the part of max that fits into min; say so when you see it. A good round also says when both ends are the same solution, because then the question is settled.
 
-Each side gets the problem, the goal, the constraints, and the facts and files it needs, and nothing about your own preference or about the other side's answer. Each takes its brief seriously: min does not grow to be safe, max does not shrink to be realistic. Both check what matters in the code or data themselves and stay short.
+Each side gets the facts and files it needs, and nothing about your own preference or the other side’s answer. Each sketches its solution first, then checks what matters in the code or data. Once both proposals are in, compare them against real dependencies, user habits, effort and migration costs.
 
 **Limits.**
 
