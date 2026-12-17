@@ -1,14 +1,35 @@
 ---
 name: pr
-description: Open or update a pull request when asked, work through checks and review feedback, and stop short of merging.
+description: Open or refresh a pull request, pass checks, address review comments in rounds, and stop unmerged (use land to merge).
+argument-hint: "PR number (optional)"
 ---
 
 # Pull request
 
-Confirm the repository, target branch and working branch. Look for an existing request for this work before opening another. Inspect the complete diff against the target and keep unrelated edits out.
+When authorized, open or update a PR and get it green without merging (merging is the `land` skill).
 
-Lead with what changes for someone using it. Give a reviewer a short way to verify that claim, including what you actually ran. Follow the project's template. Only publish material safe for that audience. Without permission or access to push and post, return a proposed title and body instead.
+## Opening & body
 
-Check failures and comments against the current revision. Reproduce a defect before fixing it. Group related fixes, answer with evidence and recheck after the push. A passing run on the previous commit says nothing about the new one.
+- Follow the target repository's PR template and commit conventions (`.github/PULL_REQUEST_TEMPLATE.md` and `AGENTS.md` when present). The template sets section names, order and any ratings.
+- Review your own diff with the repo's `review` skill before opening.
+- First explain in plain English what fails or is missing, who it affects and what changes for them. For internal work, say what the reader can now see or do.
+- Follow with evidence: implementation details and the exact test or command that failed before and passes now. Add a diagram or diff only if it helps. One paragraph is enough for a small fix; delete unused template sections.
+- **Media in Artifacts:** Visible UI changes require before/after screenshots (shoot before on `main`) plus a <30s recording when screenshots cannot show a multi-step flow. Use only verified synthetic, public-safe local/dev state; otherwise give safe text evidence instead. Docs-, skill-, or tooling-only PRs need no media.
+- **Links:** List related issues that are safe to share and distinguish closing work from partial work.
 
-Return the link, latest commit and remaining blockers or approvals. Distinguish pending checks from failures. Leave the request open, with no merge or auto-merge action.
+## Keeping it green (babysit rounds)
+
+Work in rounds once the required checks and reviews report on the head commit — never push mid-round and pay for CI twice.
+
+1. **Inspect:** Check failing checks (`gh pr checks`), unanswered review threads, and conflicts (report them).
+2. **Triage red checks:** If the failure is unrelated, rerun once only if authorized; a second failure or unexplained red check is **handed off**, never called green. For failures caused by the change, read failing logs, reproduce locally, and fix the root cause.
+3. **Answer reviews:** Verify every comment against code first (bots can be wrong). Fix the class of bug, reply with evidence if disagreeing, or link a follow-up. Escalate spec/approach changes to the user with your recommendation.
+4. **Bundle & wait:** Push one conventional commit per round, reply `Fixed in <sha>: <how>` on each thread, refresh the PR body, and wait. On GitHub, use `gh pr checks <number> --watch` where appropriate.
+
+**GitHub quota is shared:** before looping over runs or PRs state the call budget and fetch jobs once per run.
+
+## Done
+
+Report with a concise `show` summary in one of two states:
+- **Ready to land:** Required checks pass on the head SHA, every review thread has a reply after its last comment, and only user approval or human reviewers remain.
+- **Handed off:** A required check remains red (rerun failed/pending or unexplained) or a conflict blocks. Never call this ready.

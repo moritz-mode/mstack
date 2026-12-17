@@ -1,14 +1,16 @@
-# Choose a model for the work
+# Models
 
-Which mistake is expensive here? Pick a task that exposes that mistake and a routine task that shows the everyday cost. Use only options available and authorized for the material.
+Score models like an RPG stat sheet, not a leaderboard: no single model wins
+every task, so pick the stat profile that fits the job.
 
-Keep inputs, permissions, tools and the definition of success the same. Judge outputs before looking at the model names when possible.
-
-| If the work depends on... | Look for... |
-| --- | --- |
-| Accuracy | A result you can verify against the original evidence |
-| Following constraints | Respect for an exception even when the common case suggests otherwise |
-| Finishing a long task | Recovery from a failed step without losing earlier corrections |
-| Judgment | Knowing when to investigate, ask or stop |
-
-Count time and cost through the accepted result, including retries and human corrections. A fast first answer can be slow to finish. Report the trade-off for this task, with the date and settings tested. If you couldn't run a comparison, call the recommendation provisional.
+- **Knowledge.** What it knows out of the box, especially in the task's niche.
+- **Instruction Following.** Following both the instructions and their intent
+  without drifting.
+- **Stickiness.** Sticking with the task until all goals and edge cases are
+  finished.
+- **Wisdom & Taste.** Knowing when to act, ask, verify, change course, or stop—
+  plus aesthetics, emotion, and craft where judgment matters.
+- **Cost.** Total cost per finished task (token efficiency, turns, price per M
+  tokens).
+- **Speed.** Wall-clock time to completion (token efficiency, turns, latency,
+  tokens per minute).

@@ -1,14 +1,30 @@
 ---
 name: implement
-description: Build an agreed change or fix a reproducible defect and verify the result through a caller that depends on it.
+description: Implement a spec, fix, feature, test, eval, or background job test-first with structural engineering rigor, verify end to end, and prepare the PR. Use for "/implement".
 ---
 
 # Implement
 
-Translate the request into a before and after someone can observe. For a bug, reproduce it first. Get a check to fail for the right reason: an empty result is useful evidence only if the input actually reached the feature.
+Implement the spec, Linear issue, or fix following the repo's conventions and flow (`AGENTS.md` in the target repository, if present). Work test-first on logic, fixes, and evals at real seams (see the failing case fail, then pass); show screenshots on UI slices.
 
-Follow the failing case to the decision that caused it. Give the rule one obvious home, named for the thing it governs. A reader looking for how expiry works should find it in the code that decides what's expired.
+## Engineering & product discipline
 
-Change that decision and check its other callers. Preserve existing work and account for saved data and older clients. If the fix requires a new product choice or a destructive step, surface it before acting.
+- **Intended behavior first.** Before calling something a bug or changing tests, goldens, or customer-visible outputs (prices, totals, exports, documents), check accepted ADRs, docs, and standards and cite them. A change to what customers receive needs a cited source or the user's OK.
+- For a reported bug, use the target repository’s `TRIAGE.md` if available and authorized. Ask for the guide if needed; don’t guess the environment.
+- **Remove the class, not the case.** Fix the structural cause (delete the dead path, give state one owner, narrow the type) instead of patching symptoms with special cases, flags, timers, or fallbacks. Every fix ships the check that would have caught it (lint rule, type, boundary, or test).
+- **General case & durable scale.** Never overfit a schema, prompt, skill, or test to one project or demo. User-input-sized work must always complete (never cap it; use durable workflows such as Vercel Workflows when work outlasts a request). Give each suspected root cause its own subagent when available and authorized.
+- **Prefactor & delete as you go.** Clean up the surrounding path and remove superseded code, comments, and docs in the same PR — leave no shims or extended workarounds. Upgrade runtimes/deps when it improves the codebase cleanly without breaking things.
 
-Replay the failure and a nearby case that should stay unchanged. Run the relevant project checks and read the final diff. Report the observable result and any untested boundary. Leave publication and merging to separate requests.
+## Code craft & structure
+
+Where compatible with the project:
+
+- **Pure core, thin shell:** Business rules stay pure; I/O lives at the edges so routers, services, and components stay testable without mocks.
+- **Linear, deep, co-located:** Prefer clear early-return functions over single-use helpers; co-locate single-consumer helpers/types until reuse or readability calls for splitting into `components/`, `hooks/`, `lib/`, `types.ts`. Import files directly inside apps/domains (barrels at package boundaries only).
+- **Parse once, throw on failure:** Validate at boundaries and derive downstream types from one source of truth. Return values directly (`null`/empty when absent), throw typed errors on failure, and reserve discriminated unions for multi-state lifecycles.
+- **Names over comments:** Use short contextual domain names (canonical `router.ts`, `service.ts`, `contracts.ts`, `queries.ts`; no generic `utils`/`helpers`/`manager` buckets) and express conditions as named constants/predicates; write no explanatory comments (toolchain directives only).
+
+## Verification & Done
+
+- Prefer changed test files plus CI over a full local check suite.
+- Done when every spec behavior holds end to end — including loading/empty/error-recovery, pagination, and permission states on UI slices, and every read/projection/export affected by a write or schema change — tests/types pass, the diff clears `review`, and the PR is open if authorized (`pr` skill). Merge only when asked (`land`).

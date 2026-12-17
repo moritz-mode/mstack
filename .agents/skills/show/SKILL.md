@@ -1,16 +1,21 @@
 ---
 name: show
-description: Make a flow, interface or change easy to inspect when a picture or comparison would answer the question faster than prose.
+description: Explain code, flows, options, or UI visually with diagrams, code-shape views, HTML visuals, or real-component screenshots.
 ---
 
 # Show
 
-Decide what the reader should notice first. Choose a view that makes it hard to miss.
+**Intent.** Make the current topic clear at a glance. Skip preamble, keep prose brief, and choose the smallest visual that carries the key point without overwhelming the reader.
 
-- **Where does it go wrong?** Follow one item through the system. Give each participant a column and mark the first moment their states diverge.
-- **What changes?** Use the same input, crop and scale on both sides. For code, a few changed lines often beat a diagram.
-- **What will it look like?** Show the relevant screen with safe sample content. Label a proposal as a proposal. If you can't see the UI, describe the states in a table and say what you couldn't inspect.
+## Pick the right view
 
-Use names the reader can find in the product or code. Keep one awkward case in view, like the retry that takes a different path. Drop every box that doesn't help explain it.
+- **Logic / control flow:** short pseudocode or indented call tree.
+- **UI structure / ownership:** compact component tree or shallow file tree naming only boundaries and state that matter.
+- **Interactions / state transitions:** Mermaid diagram (`sequenceDiagram`, `flowchart`, `stateDiagram`).
+- **Changes to existing code or layout:** focused `diff` showing only what moves, changes, or is removed; show a whole block only when most of it is new.
+- **Dense comparison or explorable model:** one self-contained HTML page attached to the reply—never rely on local `open` on cloud machines.
+- **App UI / layout proposals:** capture the real screen or a real-component mockup in the app's screenshot workflow using real labels and desktop + mobile widths—never hand-drawn HTML imitations.
 
-Caption the result with the takeaway. If the reader needs a second explanation to decode the first one, simplify the view.
+## Done
+
+Each visual sits next to the few lines it supports and includes only the calls, files, props, states, and boundaries needed for the current question or decision.

@@ -1,14 +1,31 @@
 ---
 name: consult
-description: Seek an independent judgment on a consequential choice or a stubborn diagnosis when your own framing may be getting in the way.
+description: Get an independent, unbiased second opinion from another strong model family when stuck, facing hard trade-offs, or before big/irreversible decisions. Use for "/consult".
 ---
 
 # Consult
 
-Write down what would change your mind. Keep that and your current bet out of the brief.
+**Intent.** After working on a problem, a model defends its first framing and stops seeing it fresh. An independent second opinion from a strong model in a **different model family** breaks tunnel vision early enough to change course—use it proactively on hard tasks, loops, or undefined decisions without waiting to be asked.
 
-Give a fresh reviewer the decision, constraints and enough primary evidence to reach a different conclusion. Prefer a different model family if available. Ask for one recommendation, the assumption it rests on and a case that would break it. Keep the request read-only and within the allowed data boundary.
+## Done
 
-If the only option is a fresh context on the same model, disclose that. If you're alone, make the strongest case against your own answer and label it a self-check. Don't invent a second voice.
+You hold an independent opinion and have acted on it: your answer or plan states what the reviewer saw differently and what you adopted or rejected and why. A good second opinion is short, takes a clear position, names what would change its mind, and cites evidence it verified itself.
 
-Test the point of disagreement. For instance, if the advice hinges on retries preserving an ID, inspect a retry. Report what changed your recommendation or why you kept it. A second opinion can't decide what the user values or authorize a change.
+## How to ask
+
+- **Keep the prompt unbiased.** Pass the problem, goal, constraints, and the exact authorized facts/files to inspect—never your conclusion, preferred option, or history. Describing options is fine; ranking them is not. If reviewing a plan, frame it as "a plan under review", not yours.
+- **Ask for fresh framing and taste.** Ask the reviewer to question assumptions, reason from established practice, judge simplicity/craft as well as correctness, and say plainly if the current direction is already sound.
+- **One reviewer for most calls; two on different families (blind to each other) for large or expensive-to-reverse decisions.** When they disagree, resolve on evidence or surface the trade-off to the user.
+
+## Limits
+
+- **Strictly read-only.** The reviewer advises; you decide and stay responsible. It never edits, commits, sends, or mutates anything.
+- **Keep it bounded.** A focused question, a few reads/checks, a short answer. Ask the user before spending heavily relative to the task.
+- **Do not repeat a round merely to seek agreement.** Do not ask a reviewer what a direct read, test, or the user can answer.
+
+## Facts
+
+See `tune` ([models.md](../tune/references/models.md)) as newer generations ship.
+
+- **Different-family rule:** Pick a strong model from a *different* lab than your own thread. If no authorized independent reviewer is available, say so rather than claiming a second opinion.
+- **Machine:** Read-only reviewers can share your working tree when authorized.

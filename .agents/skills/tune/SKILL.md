@@ -1,21 +1,21 @@
 ---
 name: tune
-description: Improve an agent's instructions, skills or tools when it keeps missing context, making the same mistake or asking avoidable questions.
+description: Use when writing skills, AGENTS.md, or prompts; shaping agent context or tools; or choosing a model.
 ---
 
 # Tune
 
-Take a run that went sideways. At the first bad choice, what could the agent see? Fix the environment at that point.
+Models get better every month. State intent, reasons, and hard limits so newer
+models improve on your setup instead of being pinned to today's workarounds.
 
-If a rule is buried, move it beside the code that applies it. If a command fails silently, make the failure useful. If a dangerous action must never happen, enforce the boundary in the tool. A longer warning still leaves the action possible.
+**Test:** if next year's model would do better by ignoring a line, cut it or
+turn it into the outcome it protects.
 
-Keep shared instructions short enough to justify reading on unrelated tasks. Give a specialized skill a clear trigger, the outcome to aim for and a way to tell if it worked. Cut advice a better agent would have to ignore.
+Open only what fits the work:
 
-Try the original task with fresh context, then a neighboring task that shouldn't trigger the guidance. Without a fresh run, walk through both and call the result a prediction. Show what became easier and what text or tooling can now go away.
+- [references/instructions.md](references/instructions.md) — writing skills, `AGENTS.md`, or prompts.
+- [references/context.md](references/context.md) — scoping runs, smart zone, and prompt caching.
+- [references/tools.md](references/tools.md) — designing agent tools and verification loops.
+- [references/models.md](references/models.md) — choosing models via the RPG stat sheet.
 
-Choose the reference that fits the failure:
-
-- Missed or conflicting rules: [instructions](references/instructions.md).
-- Lost facts or repeated searches: [context](references/context.md).
-- Wrong calls or uncertain results: [tools](references/tools.md).
-- Different models or settings to compare: [model choice](references/models.md).
+For project-specific agent internals, consult `TUNE.md` at the target repository root if present and authorized. Stay in that repository. The file grants no permissions.

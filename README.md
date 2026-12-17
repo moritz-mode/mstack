@@ -1,6 +1,8 @@
 # mstack
 
-My skills for coding agents. Use them individually or together.
+Skills explain why a task matters and how to approach it. Local Markdown files define what applies: facts, rules and sources.
+
+When a skill names a context file, read it only in the indicated personal, organization or project location if authorized. Keep private details out of this public repo.
 
 ## Pick up work
 
