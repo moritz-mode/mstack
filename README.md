@@ -1,0 +1,41 @@
+# mstack
+
+My shortcuts for working with coding agents. I like to start with one awkward example. Say I delete a note on my phone while my laptop is offline. Tomorrow I open the laptop. **Does the note come back?**
+
+Here's how I'd use the skills on that problem. Pick the one that answers your question. There's no required sequence.
+
+| Skill | What I'd ask |
+| --- | --- |
+| [research](skills/research/SKILL.md) | Can an old laptop actually bring a note back? Find the write that does it. |
+| [show-me](skills/show-me/SKILL.md) | Put the phone, server and laptop side by side. Where do they disagree? |
+| [min-max](skills/min-max/SKILL.md) | Compare a fix we could make today with the sync design we'd choose from scratch. |
+| [oracle](skills/oracle/SKILL.md) | Get a fresh opinion on whether we can ever forget a deletion. |
+| [design](skills/design/SKILL.md) | Decide what happens if I edited the note offline. Give me examples I can test. |
+| [iterate](skills/iterate/SKILL.md) | Try a quieter way to offer recovery. Show me the same conflict each time. |
+| [implement](skills/implement/SKILL.md) | Keep the offline edit in recovery without restoring the deleted note. Prove it survives a restart. |
+| [review](skills/review/SKILL.md) | Check whether an older client can still undo the fix. |
+| [pr](skills/pr/SKILL.md) | Open a pull request with the two-device repro and work through the feedback. Leave it open. |
+| [land](skills/land/SKILL.md) | Merge the approved sync PR if the checks pass. Tell me which build is live. |
+| [retro](skills/retro/SKILL.md) | Why did we spend an hour testing with two devices that were both online? |
+| [working-with-agents](skills/working-with-agents/SKILL.md) | Make the offline test easy for the next agent to find. What instructions can we delete? |
+
+I use **min-max** to see how far apart the options are, **oracle** to challenge an assumption, and **design** to pick a behavior. If I need to see it to decide, I **iterate**. Once I can say what should pass, I **implement**.
+
+## Install one or all
+
+Download and unpack this repo. From its root, in a POSIX shell, set `dest` to a skills directory your agent reads. This example installs only `review`. For all of them, replace `skills/review` in the loop with `skills/*`.
+
+```sh
+dest="$HOME/.agents/skills"
+mkdir -p "$dest" &&
+for src in skills/review; do
+  target="$dest/${src##*/}"
+  if mkdir "$target"; then
+    cp "$src/SKILL.md" "$target/"
+  fi
+done
+```
+
+An existing folder gets a `mkdir` error and stays untouched. No package manager or plugins required. Reload your agent's skills, then try `/review` if it supports slash commands. Otherwise ask by name or give it the relevant `SKILL.md` directly.
+
+Each skill works on its own. A second model helps with independent advice; without one you can still get a self-check. No browser? Ask for a state table instead of a screenshot. The files grant no access or permission. A review doesn't post comments, a PR stops before merge, and landing needs explicit approval.
