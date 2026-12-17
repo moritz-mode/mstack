@@ -30,7 +30,7 @@ When a skill names a context file, read it only in the indicated personal, organ
 
 ## Review and ship
 
-- [pr](.agents/skills/pr/SKILL.md) — Open or update a pull request without merging.
+- [submit](.agents/skills/submit/SKILL.md) — Build and verify any remaining work, then get the pull request ready without merging.
 - [land](.agents/skills/land/SKILL.md) — Merge with explicit approval and verify the result.
 
 ## Explain and communicate
@@ -50,7 +50,7 @@ When a skill names a context file, read it only in the indicated personal, organ
 
 ### Naming
 
-I use one short, lowercase English verb that tells the agent what to do. Pick a precise, everyday word, not a topic or role. `teach`, not `learn`: the agent teaches, the user learns. `pr` is the exception.
+I use one short, lowercase English verb that tells the agent what to do. Pick a precise, everyday word, not a topic or role. `teach`, not `learn`: the agent teaches, the user learns.
 
 The command, folder and frontmatter `name` all match.
 

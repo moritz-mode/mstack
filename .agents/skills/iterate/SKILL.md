@@ -30,4 +30,4 @@ Shape a solution together in the tightest real feedback loop — seconds per tur
 
 ## Done
 
-On sign-off, run the relevant checks and tests, remove your temporary seed/fixture/scratch files, confirm `git status` and the diff contain only intentional product code and worthwhile tests, and open one clean PR if authorized (`implement` / `pr`). Merge only when asked (`land`).
+On sign-off, run the relevant checks and tests, remove your temporary seed/fixture/scratch files, confirm `git status` and the diff contain only intentional product code and worthwhile tests, and use [submit](../submit/SKILL.md) for one clean PR if authorized. Merge only when asked (`land`).
