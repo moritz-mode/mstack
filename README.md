@@ -45,8 +45,6 @@
 - Get a PR ready without merging → [submit](.agents/skills/submit/SKILL.md)
 - Merge with approval and verify → [land](.agents/skills/land/SKILL.md)
 
-“All” covers actionable work discussed so far in this thread. The verb sets where to stop.
-
 ### Communicate
 
 - Draft a message in your voice → [write](.agents/skills/write/SKILL.md)
@@ -62,6 +60,9 @@
 ---
 
 **Use.** Name a skill or let the agent choose. Neither grants permission. Only read authorized context files in their specified locations. Keep private details out of this public repo.
+
+- `all` covers actionable work discussed so far in this thread. The verb sets where to stop.
+- `clean cutover` previews the [migration](.agents/skills/clean/references/code.md#cutover). `land cutover` migrates data and callers, then removes obsolete columns or API contracts.
 
 **Naming.** Use a short, lowercase English verb (`teach`, not `learn`). Match the command, folder and frontmatter `name`. Start `description` with “Use when” and state the intent in one sentence. No exact match required.
 
