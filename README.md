@@ -23,16 +23,16 @@
 - Find the cause and assess urgency → [triage](.agents/skills/triage/SKILL.md)
 - Turn a rough idea or messy findings into a clear question → [sharpen](.agents/skills/sharpen/SKILL.md)
 
-### Get feedback
-
-- Get honest feedback → [challenge](.agents/skills/challenge/SKILL.md)
-- Combine independent takes on a problem → [consult](.agents/skills/consult/SKILL.md)
-
 ### Decide
 
 - Explore a fresh approach → [rethink](.agents/skills/rethink/SKILL.md)
 - Compare lean and bold plans → [contrast](.agents/skills/contrast/SKILL.md)
 - Turn a goal into a testable plan → [design](.agents/skills/design/SKILL.md)
+
+### Get feedback
+
+- Get honest feedback → [challenge](.agents/skills/challenge/SKILL.md)
+- Combine independent takes on a problem → [consult](.agents/skills/consult/SKILL.md)
 
 ### Refine
 
