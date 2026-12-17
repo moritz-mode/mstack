@@ -37,6 +37,7 @@ When a skill names a context file, read it only in the indicated personal, organ
 
 ## Improve future runs
 
+- [pick](.agents/skills/pick/SKILL.md) — Choose a model for the task, constraints and budget.
 - [reflect](.agents/skills/reflect/SKILL.md) — Learn from mistakes in a past run.
 - [tune](.agents/skills/tune/SKILL.md) — Improve the agent's instructions, skills or tools.
 

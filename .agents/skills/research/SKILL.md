@@ -31,7 +31,7 @@ argument-hint: "What should we research, and for what purpose?"
 
 ## Facts
 
-See `tune` ([models.md](../tune/references/models.md)) for model selection.
+See [pick](../pick/SKILL.md) for model selection.
 
 - **Scouts:** Use fast models for broad exploration/tracing and stronger reasoning for tighter triage. Read-only scouts can share the working tree.
 - **Synthesis stays in the main thread** (stronger taste/judgment model).

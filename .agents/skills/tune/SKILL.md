@@ -1,6 +1,6 @@
 ---
 name: tune
-description: Use when improving agent instructions, skills, prompts, context, tools or model selection.
+description: Use when improving agent instructions, skills, prompts, context or tools.
 ---
 
 # Tune
@@ -16,6 +16,7 @@ Open only what fits the work:
 - [references/instructions.md](references/instructions.md) — writing skills, `AGENTS.md`, or prompts.
 - [references/context.md](references/context.md) — scoping runs, smart zone, and prompt caching.
 - [references/tools.md](references/tools.md) — designing agent tools and verification loops.
-- [references/models.md](references/models.md) — choosing models via the RPG stat sheet.
+
+For model selection, use [pick](../pick/SKILL.md).
 
 For project-specific agent internals, consult `TUNE.md` at the target repository root if present and authorized. Stay in that repository. The file grants no permissions.
