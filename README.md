@@ -1,6 +1,6 @@
 # mstack
 
-24 skills for AI coding agents. Skills explain **why and how**; local Markdown says **what applies**: facts, rules and sources.
+25 skills for AI coding agents. Skills explain **why and how**; local Markdown says **what applies**: facts, rules and sources.
 
 ## What do you need help with?
 
@@ -11,6 +11,7 @@
 - Question the approach from scratch → [rethink](.agents/skills/rethink/SKILL.md)
 - Improve clarity within the chosen approach → [clean](.agents/skills/clean/SKILL.md)
 - Compare minimal and ambitious solutions → [contrast](.agents/skills/contrast/SKILL.md)
+- Get honest feedback on existing work or ideas → [challenge](.agents/skills/challenge/SKILL.md)
 - Get an independent second opinion → [consult](.agents/skills/consult/SKILL.md)
 
 ### Get your bearings
