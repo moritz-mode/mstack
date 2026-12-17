@@ -1,9 +1,9 @@
 ---
-name: working-with-agents
+name: tune
 description: Improve an agent's instructions, skills or tools when it keeps missing context, making the same mistake or asking avoidable questions.
 ---
 
-# Working with agents
+# Tune
 
 Take a run that went sideways. At the first bad choice, what could the agent see? Fix the environment at that point.
 
