@@ -1,9 +1,9 @@
 ---
-name: show-me
+name: show
 description: Make a flow, interface or change easy to inspect when a picture or comparison would answer the question faster than prose.
 ---
 
-# Show me
+# Show
 
 Decide what the reader should notice first. Choose a view that makes it hard to miss.
 

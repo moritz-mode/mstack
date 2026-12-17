@@ -1,9 +1,9 @@
 ---
-name: retro
+name: reflect
 description: Look back at a specific work session to identify avoidable rework and recommend a change that would help on the next run.
 ---
 
-# Retrospective
+# Reflect
 
 Find the most expensive wrong turn in the session. Use the actual requests, edits and results. If all you have is a summary, say so before drawing conclusions.
 

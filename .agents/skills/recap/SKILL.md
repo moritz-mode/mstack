@@ -1,9 +1,9 @@
 ---
-name: catch-up
+name: recap
 description: Give a quick read-only verdict on whether an earlier task still needs attention and what to do next.
 ---
 
-# Catch up
+# Recap
 
 Find the outcome the user wanted and the last thing they changed their mind about. Respect any pause. Check one current source that could prove the work unnecessary.
 
