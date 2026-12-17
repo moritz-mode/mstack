@@ -10,7 +10,7 @@ Here's how I'd use the skills on that problem. Pick the one that answers your qu
 | [prepare](.agents/skills/prepare/SKILL.md) | We're demoing offline sync on Friday. What did we promise to show, and what could stop us? |
 | [writing](.agents/skills/writing/SKILL.md) | Turn my demo notes into a short team update. Make it clear which offline case we haven't tested. |
 | [takeover](.agents/skills/takeover/SKILL.md) | Pick up the existing fix and finish the offline test. Keep the other changes intact. |
-| [triage](.agents/skills/triage/SKILL.md) | Sync errors spiked overnight. Are edits still going missing, or did the retries work? |
+| [triage](.agents/skills/triage/SKILL.md) | Use this project's `TRIAGE.md` to check the sync alert. |
 | [research](.agents/skills/research/SKILL.md) | Can an old laptop actually bring a note back? Find the write that does it. |
 | [show-me](.agents/skills/show-me/SKILL.md) | Put the phone, server and laptop side by side. Where do they disagree? |
 | [min-max](.agents/skills/min-max/SKILL.md) | Compare a fix we could make today with the sync design we'd choose from scratch. |
