@@ -16,6 +16,7 @@ Sometimes that means cutting a step. Sometimes it means giving a concept a name,
 - [Text](references/text.md): make the point easier to grasp and act on.
 
 **Show before editing.** Use [show](../show/SKILL.md) to compare the current state with clearly labeled proposals, using a focused diff, an annotated view or another fitting visual. Rank meaningful changes by impact. Say briefly what each would improve, flag material trade-offs and recommend where to start.
+For `clean cutover`, show both [migration and removal](references/code.md#cutover).
 
 Let the user choose or confirm the scope before editing. If they already authorized an exact change, show it first and make only that change.
 
