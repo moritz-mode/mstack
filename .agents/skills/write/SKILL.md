@@ -1,6 +1,6 @@
 ---
 name: write
-description: Use when drafting, rewriting, shortening, or polishing anything the user writes in their own name—emails, LinkedIn posts and graphics, Slack messages, or other personal messages.
+description: Use when the user wants to draft or edit a message in their own voice, including emails, chats and posts with graphics.
 ---
 
 # Write in the user's name

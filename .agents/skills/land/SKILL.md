@@ -1,6 +1,6 @@
 ---
 name: land
-description: "Land a PR on main: prepare it, pass the merge gate, merge, and confirm the release holds. Use on the user's go to merge, ship, or land."
+description: Use when the user explicitly authorizes merging a specific pull request or set of changes.
 argument-hint: "PR number"
 ---
 

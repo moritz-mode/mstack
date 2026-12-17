@@ -1,6 +1,6 @@
 ---
 name: show
-description: Explain code, flows, options, or UI visually with diagrams, code-shape views, HTML visuals, or real-component screenshots.
+description: Use when a visual would explain code, a flow, an interface or a trade-off more clearly than words alone.
 ---
 
 # Show

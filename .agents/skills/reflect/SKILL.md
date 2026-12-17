@@ -1,6 +1,6 @@
 ---
 name: reflect
-description: Look back at a specific work session to identify avoidable rework and recommend a change that would help on the next run.
+description: Use when the user wants to understand what went wrong in a work session or what to do differently next time.
 ---
 
 # Reflect

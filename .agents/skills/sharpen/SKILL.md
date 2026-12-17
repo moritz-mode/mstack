@@ -1,6 +1,6 @@
 ---
 name: sharpen
-description: Clarify a tangled thought when the central point or decision is hard to see.
+description: Use when the user wants to clarify an idea or several decisions are tangled together.
 ---
 
 # Sharpen

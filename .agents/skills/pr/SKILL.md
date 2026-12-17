@@ -1,6 +1,6 @@
 ---
 name: pr
-description: Open or refresh a pull request, pass checks, address review comments in rounds, and stop unmerged (use land to merge).
+description: Use when the user wants a pull request opened, updated or brought through checks and feedback without merging.
 argument-hint: "PR number (optional)"
 ---
 

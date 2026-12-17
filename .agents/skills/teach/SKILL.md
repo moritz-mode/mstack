@@ -1,6 +1,6 @@
 ---
 name: teach
-description: Teach a skill or concept through a first attempt, feedback and practice tied to something the learner wants to do.
+description: Use when the user wants to learn a skill or understand a concept well enough to apply it independently.
 ---
 
 # Teach

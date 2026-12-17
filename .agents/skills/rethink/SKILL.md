@@ -1,6 +1,6 @@
 ---
 name: rethink
-description: Challenge the current approach and explore different ways to reach the user's goal.
+description: Use when the current approach is in doubt or repeated fixes leave the underlying problem unsolved.
 ---
 
 # Rethink

@@ -1,6 +1,6 @@
 ---
 name: contrast
-description: Compare the smallest elegant fix (Min) against the ideal unbounded design (Max) using two parallel subagents on the same model. Use for "/contrast".
+description: Use when the user wants to compare a minimal fix with a full redesign.
 ---
 
 # Contrast

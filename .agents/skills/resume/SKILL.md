@@ -1,6 +1,6 @@
 ---
 name: resume
-description: Resume authorized work from an existing conversation, branch or unfinished change while preserving other contributors' work and credit.
+description: Use when the user wants to continue authorized work from an earlier conversation, branch or handoff.
 ---
 
 # Resume

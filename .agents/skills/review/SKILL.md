@@ -1,6 +1,6 @@
 ---
 name: review
-description: Inspect a proposed change for concrete failures, missed requirements and unintended effects without editing or posting a review.
+description: Use when the user wants a proposed change checked for defects without editing it or posting a review.
 ---
 
 # Review

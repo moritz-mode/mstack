@@ -1,6 +1,6 @@
 ---
 name: recap
-description: Use for a quick status check on this or a named thread (“/recap”, “catch me up”, “Hol mich ab”, “Wo stehen wir?”).
+description: Use when the user asks where work stands, e.g. “catch me up” or “Wo stehen wir?”
 ---
 
 # Recap
