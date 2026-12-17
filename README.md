@@ -36,21 +36,4 @@ My skills for coding agents. Use them individually or together.
 - [reflect](.agents/skills/reflect/SKILL.md) — Learn from mistakes in a past run.
 - [tune](.agents/skills/tune/SKILL.md) — Improve the agent's instructions, skills or tools.
 
-## Install one or all
-
-From the repo root, set `dest` to your agent's skills directory. Run this in a POSIX shell for `review`, or replace `.agents/skills/review` with `.agents/skills/*` for all skills.
-
-```sh
-dest="$HOME/.agents/skills"
-mkdir -p "$dest" &&
-for src in .agents/skills/review; do
-  target="$dest/${src##*/}"
-  if mkdir "$target"; then
-    cp -R "$src/." "$target/"
-  fi
-done
-```
-
-Existing folders trigger a `mkdir` error and stay untouched. Keep each skill's folder intact so its reference links work. Reload your agent's skills, then ask by name.
-
-Inspiration for `recap` and `resume`: [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills).
+Inspiration for `recap` and `resume`: [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills). For `show`: [HumanLayer](https://www.humanlayer.com/blog/show-me-skill).

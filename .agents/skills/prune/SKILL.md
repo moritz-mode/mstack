@@ -5,10 +5,12 @@ description: Simplify existing code, interfaces, documents or messages that take
 
 # Prune
 
-Keep the goal and approach. Aim for the cleanest result within the request, not the fewest words or the smallest diff. What will people no longer have to figure out or keep in sync?
+Keep the goal and approach. Find the cleanest solution within that scope. What will the reader, user or caller no longer have to figure out or keep in sync?
 
-**For readers and users**, render the PDF pages, try the task in the app or read the message in its channel before editing. Where do people have to hunt, reread or guess? Cut repetition, put conditions before the choices they affect or remove a needless step. Preserve meaning, essential context, safeguards and accessibility. Reopen the result and repeat the task, including important exceptions.
+Open only the guides that fit. Combine them when the task crosses boundaries, such as a PDF that needs both layout and wording changes.
 
-**For code**, follow real callers through execution. Check which behavior, data and protections they depend on. Remove redundant state and paths, migrate affected callers safely and delete obsolete scaffolding. Test the same outcomes through those callers, including failures.
+- [Code](references/code.md): follow the behavior through its callers.
+- [Interfaces and rendered documents](references/visuals.md): follow the task across screens or pages.
+- [Text](references/text.md): make the point easier to grasp and act on.
 
-Leave unrelated work alone. Say what got easier and how you checked. If you couldn't inspect the before and after in use, name the gap instead of claiming success.
+Try the actual task before and after the edit. Say what got easier and what stayed intact. If you couldn't verify either version in use, name the gap.
