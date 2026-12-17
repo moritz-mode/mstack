@@ -13,6 +13,7 @@ My skills for coding agents. Use them individually or together.
 - [triage](.agents/skills/triage/SKILL.md) — Assess a report using the project's `TRIAGE.md`.
 - [show](.agents/skills/show/SKILL.md) — Explain a flow or change visually.
 - [contrast](.agents/skills/contrast/SKILL.md) — Compare a minimal fix with a redesign.
+- [rethink](.agents/skills/rethink/SKILL.md) — Question whether the current approach fits the goal.
 - [consult](.agents/skills/consult/SKILL.md) — Seek a second opinion on a decision.
 
 ## Build and ship
