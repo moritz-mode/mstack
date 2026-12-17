@@ -37,6 +37,7 @@ Open only what fits the target:
 - [searching.md](searching.md) — source map, queries, traps, and stop rules.
 - [answering.md](answering.md) & [briefing.md](briefing.md) — ranking, verdict-first shape, and naming unread sources.
 - [meeting.md](meeting.md) — external counterpart research & talk guide.
+- Only if the user asks for a draft reply, use [write](../write/SKILL.md) to draft it in their voice.
 - For internal sources and customer setup, use `PREPARE.md` in the organization’s Drive only if available and authorized. It grants no access. Otherwise work from the available evidence.
 
 ## Done
