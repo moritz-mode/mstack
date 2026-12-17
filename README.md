@@ -50,7 +50,7 @@ The command, folder and frontmatter `name` all match.
 
 ### When to use
 
-The `description` names the situation that calls for the skill, not the steps it follows. Mention the nearest alternative only if the two are easy to confuse.
+The `description` names the intent or situation, not the steps. The cue can be a phrase, the context or both. Include distinctive wording when it helps, but don't require an exact match. Mention a neighboring skill only if the two are easy to confuse.
 
 ---
 
