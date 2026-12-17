@@ -19,9 +19,9 @@
 
 ### Investigate
 
-- Clarify the real question → [sharpen](.agents/skills/sharpen/SKILL.md)
 - Find answers across sources → [research](.agents/skills/research/SKILL.md)
 - Find the cause and assess urgency → [triage](.agents/skills/triage/SKILL.md)
+- Turn a rough idea or messy findings into a clear question → [sharpen](.agents/skills/sharpen/SKILL.md)
 
 ### Get feedback
 
