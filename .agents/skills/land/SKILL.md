@@ -22,9 +22,12 @@ blockers without stalling on nits—and confirm production holds.
   migration impact, a conflict resolution or rollout cleanup that drops or
   reverts a recent human-directed change, or an open product or reviewer
   decision.
-- **Stop the line on a red `main`.** Never merge over a failing latest
-  completed CI run on `main`, a failed production deploy, or an unhealthy
-  production health endpoint.
+- **Stop the line on a red `main`.** Stop if the latest completed CI run on
+  `main` failed, a newer run is already failing, a production deploy failed
+  or the production health endpoint is unhealthy. The only exception is
+  a PR explicitly authorized to fix that failure through the
+  repository’s documented repair process. Cite the failing run and jobs or
+  equivalent evidence. Unrelated failures still block.
 - **No production writes** during post-deploy verification without approval.
 
 ## How a PR lands
@@ -35,13 +38,17 @@ blockers without stalling on nits—and confirm production holds.
    bundled in one commit and push. Nits do not block landing or justify
    another CI round: leave a brief reasoned reply (or a Linear follow-up link
    when worth tracking) and resolve addressed bot threads yourself.
-2. **Merge `main` only when needed.** Merge `origin/main` in only on conflict
-   or overlapping changes. Never force-push when squash-merging; a needless
-   merge only restarts CI. On conflicts, keep both intents; where they exclude
+2. **Merge `main` only when needed.** A repair branch must include the current
+   `origin/main`. Otherwise merge it in only on conflict or overlapping
+   changes. Never force-push when squash-merging; a needless merge only
+   restarts CI. On conflicts, keep both intents; where they exclude
    each other, stop and ask before discarding either change.
-3. **Gate and merge.** Once checks have settled, run the repository’s merge gate if present. Only proceed if it passes. Confirm the PR is open and ready, required checks passed on
-   the head SHA, no conflict exists, and `main` is green. Read the final diff
-   if fixes or merges changed it, then run
+3. **Gate and merge.** Confirm the PR is open, ready and conflict-free, and
+   its own required checks passed on the reviewed head. Run the repository’s
+   merge gate if present and stop if it fails. `main` must be green except
+   for the authorized repair above, which requires the repository’s gate
+   to pass in repair mode on that same head.
+   Read the final diff if fixes or merges changed it, then run
    the approved merge method pinned to the reviewed head (for squash on GitHub,
    `gh pr merge <number> --squash --match-head-commit <sha>`). Confirm linked `Closes` issues reached Done.
 4. **Verify the release (scaled to risk).**

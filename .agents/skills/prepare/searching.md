@@ -87,6 +87,9 @@ Map results down to the fields you need; raw rows run to tens of thousands of ch
 
 - Compare repeated UI actions with what actually changed to spot a feature
   that does nothing for the user.
+- When people correct suggestions, compare each original value with the
+  final value. Within each category, do corrections consistently go in
+  the same direction?
 - Read member join times against incident times before claiming the customer
   saw a problem.
 
