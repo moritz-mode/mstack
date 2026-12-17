@@ -26,7 +26,7 @@
 ### Get feedback
 
 - Get honest feedback → [challenge](.agents/skills/challenge/SKILL.md)
-- Get a second opinion → [consult](.agents/skills/consult/SKILL.md)
+- Get fresh ideas and perspectives → [consult](.agents/skills/consult/SKILL.md)
 
 ### Decide
 
