@@ -1,6 +1,6 @@
 ---
 name: sharpen
-description: Use when the user wants to clarify an idea or several decisions are tangled together.
+description: Use when the user wants to clarify an idea, distill messy findings or untangle decisions.
 ---
 
 # Sharpen
