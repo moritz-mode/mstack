@@ -27,4 +27,5 @@ Where compatible with the project:
 ## Verification & Done
 
 - Prefer changed test files plus CI over a full local check suite.
-- Done when every spec behavior holds end to end — including loading/empty/error-recovery, pagination, and permission states on UI slices, and every read/projection/export affected by a write or schema change — tests/types pass, the diff clears `review`, and the PR is open if authorized (`pr` skill). Merge only when asked (`land`).
+- Review your own diff against the spec and affected callers. Use the target repository's `review` skill if it has one.
+- Done when every spec behavior holds end to end — including loading/empty/error-recovery, pagination, and permission states on UI slices, and every read/projection/export affected by a write or schema change — tests/types pass, review blockers are resolved, and the PR is open if authorized (`pr` skill). Merge only when asked (`land`).

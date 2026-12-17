@@ -28,7 +28,6 @@ When a skill names a context file, read it only in the indicated personal, organ
 
 ## Review and ship
 
-- [review](.agents/skills/review/SKILL.md) — Check a change for defects and missed requirements.
 - [pr](.agents/skills/pr/SKILL.md) — Open or update a pull request without merging.
 - [land](.agents/skills/land/SKILL.md) — Merge with explicit approval and verify the result.
 
