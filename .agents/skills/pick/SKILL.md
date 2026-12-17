@@ -7,7 +7,7 @@ description: Use when the user wants a model recommendation or a task needs rout
 
 What matters most for this task, and what would a mistake cost? Start with models available and authorized for the work and its data. Respect the caller's constraints and the user's current choice. If they conflict, say why rather than silently switching.
 
-Start with the task in the [December 2026 shortlist](references/catalog.md). These are personal preferences, not a live model list:
+Start with the task in the [December 2026 shortlist](references/catalog.md). These are subjective preferences, not a live model list:
 
 - **Exploration and research:** GPT Terra or Gemini Hydrogen. For high-volume extraction, GPT Luna or Claude Haiku.
 - **Implementation:** Claude Sonnet for everyday work, Claude Opus when craft and judgment matter most.

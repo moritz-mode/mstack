@@ -1,6 +1,6 @@
 # Model shortlist (December 2026)
 
-Subjective RPG stat-sheet snapshot of models I reached for most—not a benchmark, complete list, or fixed rule.
+Subjective RPG stat-sheet snapshot of models we reach for most—not a benchmark, complete list, or fixed rule.
 
 Historical cost estimates for this December 2026 snapshot (USD per million input/output tokens): `$$` spans Opus at $4/$20 to Sonnet/Sol at $2/$10; `$` spans Terra at $1/$5 to Luna/Haiku at $0.10/$0.50. These are not current quotes. Check availability, exact rates and provider-qualified IDs in your environment before choosing.
 
