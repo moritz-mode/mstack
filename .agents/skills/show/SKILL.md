@@ -7,6 +7,8 @@ description: Use when a visual would explain code, a flow, an interface or a tra
 
 **Intent.** Make the current topic clear at a glance. Skip preamble, keep prose brief, and choose the smallest visual that carries the key point without overwhelming the reader.
 
+When explaining a change, prefer **before and after**. Use the same real example on both sides so the reader can see what changes for them. Label a proposed result as a proposal, not something you observed.
+
 ## Pick the right view
 
 - **Logic / control flow:** short pseudocode or indented call tree.
