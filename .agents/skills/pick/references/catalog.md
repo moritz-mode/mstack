@@ -1,4 +1,8 @@
-# Model shortlist (December 2026)
+# Model shortlist
+
+**Current overall preference: GPT 6.3 Astra** (`openai/gpt-6.3-astra`). This is a preference, not a benchmark result. No ratings or prices from an earlier version carry over.
+
+## Historical ratings (December 2026)
 
 Subjective RPG stat-sheet snapshot of models we reach for most—not a benchmark, complete list, or fixed rule.
 
@@ -8,7 +12,6 @@ Scale: `●` low · `●●` solid · `●●●` standout · Cost band: `$` low
 
 | Model | Knowledge | Following | Stickiness | Wisdom & Taste | Speed | Cost | Sweet spot |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | --- |
-| GPT Astra (`openai/gpt-6.2-astra`) | ●●● | ●●● | ●●● | ●● | ● | $$$ | Hardest bugs, deep reviews, high-stakes triage |
 | GPT Sol (`openai/gpt-6.2-sol`) | ●● | ●●● | ●●● | ● | ●●● | $$ | Fast triage, reviews, crisp execution |
 | GPT Terra (`openai/gpt-6.1-terra`) | ●● | ●●● | ●● | ● | ●●● | $ | Exploration, tracing, read-only research scouts |
 | Claude Fable (`anthropic/claude-fable-5-2`) | ●●● | ●●● | ●●● | ●●● | ● | $$$ | Deep wisdom, taste, architecture, hard judgment |
