@@ -11,7 +11,7 @@ When authorized, open or update a PR and get it green without merging (merging i
 ## Opening & body
 
 - Follow the target repository's PR template and commit conventions (`.github/PULL_REQUEST_TEMPLATE.md` and `AGENTS.md` when present). The template sets section names, order and any ratings.
-- Review your own diff with the repo's `review` skill before opening.
+- Review your own diff before opening. Use the target repository's `review` skill if it has one.
 - First explain in plain English what fails or is missing, who it affects and what changes for them. For internal work, say what the reader can now see or do.
 - Follow with evidence: implementation details and the exact test or command that failed before and passes now. Add a diagram or diff only if it helps. One paragraph is enough for a small fix; delete unused template sections.
 - **Media in Artifacts:** Visible UI changes require before/after screenshots (shoot before on `main`) plus a <30s recording when screenshots cannot show a multi-step flow. Use only verified synthetic, public-safe local/dev state; otherwise give safe text evidence instead. Docs-, skill-, or tooling-only PRs need no media.
