@@ -1,9 +1,9 @@
 ---
-name: takeover
+name: resume
 description: Resume authorized work from an existing conversation, branch or unfinished change while preserving other contributors' work and credit.
 ---
 
-# Takeover
+# Resume
 
 Read the original request, then the later corrections, decisions and holds. Compare them with the handoff. If a summary says to replace the importer but the user later asked for a failing test only, the test is the job.
 

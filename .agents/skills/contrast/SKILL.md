@@ -1,9 +1,9 @@
 ---
-name: min-max
+name: contrast
 description: Compare two credible extremes when choosing how much of a system to change to solve a specific problem.
 ---
 
-# Min-max
+# Contrast
 
 Give both designs the same failing example and the same definition of success. Keep real constraints, especially safety and compatibility, fixed.
 

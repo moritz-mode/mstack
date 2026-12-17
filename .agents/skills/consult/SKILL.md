@@ -1,9 +1,9 @@
 ---
-name: oracle
+name: consult
 description: Seek an independent judgment on a consequential choice or a stubborn diagnosis when your own framing may be getting in the way.
 ---
 
-# Oracle
+# Consult
 
 Write down what would change your mind. Keep that and your current bet out of the brief.
 

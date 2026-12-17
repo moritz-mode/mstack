@@ -1,9 +1,9 @@
 ---
-name: writing
+name: write
 description: Draft or tighten an email, team message or professional social post in the user's own voice for a specific reader.
 ---
 
-# Writing
+# Write
 
 Who will read this, and what should they know or do afterward? Start with the sentence you'd keep if the reader had time for only one.
 
