@@ -1,11 +1,11 @@
 ---
 name: consult
-description: Use when the user wants an independent second opinion, work is stuck or a decision is hard to reverse.
+description: Use when the user wants fresh ideas or an independent second opinion, work is stuck or a decision is hard to reverse.
 ---
 
 # Consult
 
-**Intent.** After working on a problem, a model defends its first framing and stops seeing it fresh. An independent second opinion breaks tunnel vision early enough to change course—use it proactively on hard tasks, loops, or undefined decisions without waiting to be asked.
+**Intent.** After working on a problem, a model can get stuck defending its first framing. Ask for independent ways to solve the same problem while there’s still time to change course. Use this proactively on hard tasks, loops or open decisions.
 
 ## Done
 
@@ -13,9 +13,11 @@ You hold an independent opinion and have acted on it: your answer or plan states
 
 ## How to ask
 
-- **Keep the prompt unbiased.** Pass the problem, goal, constraints, and the exact authorized facts/files to inspect—never your conclusion, preferred option, or history. Describing options is fine; ranking them is not. If reviewing a plan, frame it as "a plan under review", not yours.
+- **Keep the prompt unbiased.** Pass the problem, goal, hard constraints and the exact authorized facts/files to inspect—never your conclusion, preferred option or history.
+- **For an open question, start from the goal.** Borrow the [rethink](../rethink/SKILL.md) approach: each reviewer sketches a solution from scratch before seeing any proposal or other answer, then checks it against real constraints. Don’t start another round of reviewers.
+- **For a specific review, share the plan.** Frame it as "a plan under review", not yours. Describing options is fine; ranking them is not.
 - **Ask for fresh framing and taste.** Ask the reviewer to question assumptions, reason from established practice, judge simplicity/craft as well as correctness, and say plainly if the current direction is already sound.
-- **Match the depth to the request and stakes.** One focused, independent judgment often suffices. When broader consultation is requested or warranted, ask reviewers to examine the same question from distinct, relevant perspectives, blind to each other's answers. Resolve disagreements on evidence, not votes, or surface the trade-off to the user.
+- **Match the depth to the request and stakes.** One focused, independent judgment often suffices. When broader consultation is requested or warranted, ask reviewers to examine the same question from distinct, relevant perspectives, blind to each other's answers. Combine the strongest compatible ideas based on evidence, not votes or averages. Surface unresolved trade-offs to the user.
 
 ## Limits
 
