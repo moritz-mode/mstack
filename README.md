@@ -11,6 +11,7 @@ When a skill names a context file, read it only in the indicated personal, organ
 
 ## Investigate and compare
 
+- [sharpen](.agents/skills/sharpen/SKILL.md) — Find the central point or question in a tangled thought.
 - [research](.agents/skills/research/SKILL.md) — Answer a question with evidence from multiple sources.
 - [triage](.agents/skills/triage/SKILL.md) — Assess a report using the project's `TRIAGE.md`.
 - [show](.agents/skills/show/SKILL.md) — Explain a flow or change visually.
@@ -32,6 +33,7 @@ When a skill names a context file, read it only in the indicated personal, organ
 
 - [prepare](.agents/skills/prepare/SKILL.md) — Identify commitments, risks and decisions ahead of an event or deadline.
 - [write](.agents/skills/write/SKILL.md) — Draft a message in your voice for its intended audience.
+- [teach](.agents/skills/teach/SKILL.md) — Set a learning goal, demonstrate one move and coach the first attempt.
 
 ## Improve future runs
 
