@@ -46,11 +46,11 @@ mkdir -p "$dest" &&
 for src in .agents/skills/review; do
   target="$dest/${src##*/}"
   if mkdir "$target"; then
-    cp "$src/SKILL.md" "$target/"
+    cp -R "$src/." "$target/"
   fi
 done
 ```
 
-Existing folders trigger a `mkdir` error and stay untouched. Reload your agent's skills, then ask by name or provide the `SKILL.md` directly.
+Existing folders trigger a `mkdir` error and stay untouched. Keep each skill's folder intact so its reference links work. Reload your agent's skills, then ask by name.
 
 Inspiration for `recap` and `resume`: [t3dotgg/tstack](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills).

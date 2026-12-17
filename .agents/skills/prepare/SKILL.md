@@ -14,3 +14,5 @@ Check the latest evidence before raising an alarm. Drop resolved items. A quick 
 Lead with the biggest remaining risk and one useful next step. Pull out decisions only the user can make, with a recommendation and when it's needed. Link the evidence or identify the note behind each claim.
 
 Work from what's available, even if that's just pasted text. Name gaps without treating silence as a missed commitment. Stay read-only: don't send messages, edit records or change access.
+
+For a busy week, [sort competing commitments](references/commitments.md). For a conversation, [plan the questions](references/meetings.md). Before a demo or launch, [check readiness](references/readiness.md).
