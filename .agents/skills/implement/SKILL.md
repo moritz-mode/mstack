@@ -7,6 +7,12 @@ description: Use when the user wants an agreed feature, fix, test, eval or backg
 
 Implement the spec, Linear issue, or fix following the repo's conventions and flow (`AGENTS.md` in the target repository, if present). Work test-first on logic, fixes, and evals at real seams (see the failing case fail, then pass); show screenshots on UI slices.
 
+## Thread-wide scope
+
+“Implement all”, “submit all” and “land all” (including “all changes”) cover all actionable work discussed in this thread up to that message, across PRs and repositories. Respect explicit holds and later corrections. Exclude rejected or parked alternatives, unrelated or pre-existing work and new scope added later.
+
+“All” changes the scope, not the permissions. Implement stops after verification, submit at PR readiness, land after authorized merge and verification. Reuse completed work. Access and production limits still apply.
+
 ## Engineering & product discipline
 
 - **Intended behavior first.** Before calling something a bug or changing tests, goldens, or customer-visible outputs (prices, totals, exports, documents), check accepted ADRs, docs, and standards and cite them. A change to what customers receive needs a cited source or the user's OK.
@@ -28,4 +34,4 @@ Where compatible with the project:
 
 - Prefer changed test files plus CI over a full local check suite.
 - Review your own diff against the spec and affected callers. Use the target repository's `review` skill if it has one.
-- Done when every spec behavior holds end to end — including loading/empty/error-recovery, pagination, and permission states on UI slices, and every read/projection/export affected by a write or schema change — tests/types pass, review blockers are resolved, and the PR is open if authorized (`pr` skill). Merge only when asked (`land`).
+- Done when every spec behavior holds end to end — including loading/empty/error-recovery, pagination, and permission states on UI slices, and every read/projection/export affected by a write or schema change — tests/types pass and review blockers are resolved. Stop here. Implementation alone does not authorize publishing or merging.

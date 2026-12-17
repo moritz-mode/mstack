@@ -14,7 +14,7 @@ blockers without stalling on nits—and confirm production holds.
 ## Limits
 
 - **A go covers the work it was given for:** one PR, a named series, or a
-  whole plan. Land each of its PRs when the gate
+  whole plan. “Land all” and “land all changes” cover [all actionable work in the thread up to that message](../implement/SKILL.md#thread-wide-scope), not just the last PR. Land each of its PRs when the gate
   passes and never re-ask per PR. Without a go, ask once for all the work
   that remains.
 - **Pause only on surprises.** Stop and ask (change, risk, recommendation)
@@ -29,9 +29,8 @@ blockers without stalling on nits—and confirm production holds.
 
 ## How a PR lands
 
-1. **Ready the PR.** Bring it to the `pr` skill standard (open one if none
-   exists and you are authorized, refresh body/evidence, and finish babysit rounds on required checks).
-   Wait for them to settle as `pr` describes. Fix real blockers
+1. **Ready the PR.** Start with [implement](../implement/SKILL.md) for unfinished work, then [submit](../submit/SKILL.md) for PR readiness. Skip completed stages. If the PR is ready, go straight to the merge checks.
+   Reuse the existing PR; open one only if needed and authorized. Fix real blockers
    (bugs, data or security risk, red required checks, open human requests)
    bundled in one commit and push. Nits do not block landing or justify
    another CI round: leave a brief reasoned reply (or a Linear follow-up link

@@ -1,12 +1,14 @@
 ---
-name: pr
-description: Use when the user wants a pull request opened, updated or brought through checks and feedback without merging.
+name: submit
+description: Use when the user asks for a pull request (PR, pr, /pr) or wants one updated or ready to merge.
 argument-hint: "PR number (optional)"
 ---
 
-# Pull request
+# Submit
 
-When authorized, open or update a PR and get it green without merging (merging is the `land` skill).
+Answer questions read-only. Mentioning a PR is not permission to publish. When authorized, open or update a PR and get it ready without merging.
+
+Check existing work first. If building or verification remains, start with [implement](../implement/SKILL.md). Reuse the existing PR and skip completed steps. For “submit all”, apply [the thread-wide scope](../implement/SKILL.md#thread-wide-scope) and stop at readiness for each PR.
 
 ## Opening & body
 
@@ -24,7 +26,7 @@ Work in rounds once the required checks and reviews report on the head commit �
 1. **Inspect:** Check failing checks (`gh pr checks`), unanswered review threads, and conflicts (report them).
 2. **Triage red checks:** If the failure is unrelated, rerun once only if authorized; a second failure or unexplained red check is **handed off**, never called green. For failures caused by the change, read failing logs, reproduce locally, and fix the root cause.
 3. **Answer reviews:** Verify every comment against code first (bots can be wrong). Fix the class of bug, reply with evidence if disagreeing, or link a follow-up. Escalate spec/approach changes to the user with your recommendation.
-4. **Bundle & wait:** Push one conventional commit per round, reply `Fixed in <sha>: <how>` on each thread, refresh the PR body, and wait. On GitHub, use `gh pr checks <number> --watch` where appropriate.
+4. **Bundle & wait:** If fixes are needed, push one conventional commit per round, reply `Fixed in <sha>: <how>` on each addressed thread, refresh the PR body, and wait. On GitHub, use `gh pr checks <number> --watch` where appropriate.
 
 **GitHub quota is shared:** before looping over runs or PRs state the call budget and fetch jobs once per run.
 
