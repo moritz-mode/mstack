@@ -1,6 +1,6 @@
 ---
 name: consult
-description: Get an independent, unbiased second opinion from another strong model family when stuck, facing hard trade-offs, or before big/irreversible decisions. Use for "/consult".
+description: Use when the user wants an independent second opinion, work is stuck or a decision is hard to reverse.
 ---
 
 # Consult

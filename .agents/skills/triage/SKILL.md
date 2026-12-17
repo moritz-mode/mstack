@@ -1,6 +1,6 @@
 ---
 name: triage
-description: Triage an incoming report or diagnose an alert using the project's guide.
+description: Use when an incoming report, alert or exception needs a diagnosis or a decision about urgency.
 ---
 
 # Triage

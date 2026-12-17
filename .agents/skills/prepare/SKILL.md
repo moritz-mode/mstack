@@ -1,6 +1,6 @@
 ---
 name: prepare
-description: Prepare the user for an upcoming meeting, day, week, demo, launch, or decision by finding what matters, what's due, and what slipped. Use for "/prepare".
+description: Use when the user needs to know what matters or might slip ahead of a meeting, day, week, demo, launch or decision.
 ---
 
 # Prepare

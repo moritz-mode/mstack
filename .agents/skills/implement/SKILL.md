@@ -1,6 +1,6 @@
 ---
 name: implement
-description: Implement a spec, fix, feature, test, eval, or background job test-first with structural engineering rigor, verify end to end, and prepare the PR. Use for "/implement".
+description: Use when the user wants an agreed feature, fix, test, eval or background job built and verified.
 ---
 
 # Implement

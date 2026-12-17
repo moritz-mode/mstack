@@ -1,6 +1,6 @@
 ---
 name: iterate
-description: Fast tight-loop iteration to shape UI, logic, prompts, or exports against real data until sign-off, then prepare one clean PR. Use for "/iterate".
+description: Use when the right result for a screen, prompt, rule or export is easier to judge through feedback than to specify upfront.
 ---
 
 # Iterate

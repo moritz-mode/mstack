@@ -1,6 +1,6 @@
 ---
 name: research
-description: Research a topic, codebase area, bug, or customer/market case with parallel read-only scouts, yielding a show summary and grounded Markdown report. Use for "/research".
+description: Use when a question about a topic, codebase, bug or market needs evidence from multiple sources.
 argument-hint: "What should we research, and for what purpose?"
 ---
 

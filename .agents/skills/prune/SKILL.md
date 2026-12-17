@@ -1,6 +1,6 @@
 ---
 name: prune
-description: Simplify existing code, interfaces, documents or messages that take more effort than necessary to use, understand or change.
+description: Use when existing code, interfaces or text need simplifying without changing the underlying approach.
 ---
 
 # Prune

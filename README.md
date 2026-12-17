@@ -50,7 +50,9 @@ The command, folder and frontmatter `name` all match.
 
 ### When to use
 
-The `description` names the intent or situation, not the steps. The cue can be a phrase, the context or both. Include distinctive wording when it helps, but don't require an exact match. Mention a neighboring skill only if the two are easy to confuse.
+Start `description` with “Use when” and name the user's intent or the situation in one short sentence. Include distinctive phrases only when they help. No exact match is required.
+
+The model can choose any skill from context, and you can invoke it by name. Selecting a skill grants no permission to act.
 
 ---
 

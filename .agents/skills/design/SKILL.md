@@ -1,6 +1,6 @@
 ---
 name: design
-description: Propose the elegant solution to a problem, converge on open decisions, and record the agreed design as a spec when ready. Use for "/design".
+description: Use when the goal is clear but the behavior or trade-offs still need to be settled before building.
 argument-hint: "What should we design, or which issue should hold the spec?"
 ---
 

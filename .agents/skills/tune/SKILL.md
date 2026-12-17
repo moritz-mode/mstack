@@ -1,6 +1,6 @@
 ---
 name: tune
-description: Use when writing skills, AGENTS.md, or prompts; shaping agent context or tools; or choosing a model.
+description: Use when improving agent instructions, skills, prompts, context, tools or model selection.
 ---
 
 # Tune
