@@ -20,6 +20,7 @@ My skills for coding agents. Use them individually or together.
 - [design](.agents/skills/design/SKILL.md) — Turn an open question into a testable plan.
 - [implement](.agents/skills/implement/SKILL.md) — Build and verify an agreed change.
 - [iterate](.agents/skills/iterate/SKILL.md) — Refine a result through short feedback rounds.
+- [prune](.agents/skills/prune/SKILL.md) — Simplify code, interfaces or text while preserving what matters.
 - [review](.agents/skills/review/SKILL.md) — Check a change for defects and missed requirements.
 - [pr](.agents/skills/pr/SKILL.md) — Open or update a pull request without merging.
 - [land](.agents/skills/land/SKILL.md) — Merge with explicit approval and verify the result.
@@ -28,7 +29,6 @@ My skills for coding agents. Use them individually or together.
 
 - [prepare](.agents/skills/prepare/SKILL.md) — Identify commitments, risks and decisions ahead of an event or deadline.
 - [write](.agents/skills/write/SKILL.md) — Draft a message in your voice for its intended audience.
-- [prune](.agents/skills/prune/SKILL.md) — Rethink a page, message or flow to make the user's task simpler.
 
 ## Improve future runs
 
