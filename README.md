@@ -26,7 +26,7 @@ When a skill names a context file, read it only in the indicated personal, organ
 - [coordinate](.agents/skills/coordinate/SKILL.md) — Bring work across people or agents to one verified outcome.
 - [implement](.agents/skills/implement/SKILL.md) — Build and verify an agreed change.
 - [iterate](.agents/skills/iterate/SKILL.md) — Refine a result through short feedback rounds.
-- [prune](.agents/skills/prune/SKILL.md) — Simplify code, interfaces or text while preserving what matters.
+- [clean](.agents/skills/clean/SKILL.md) — Make code, interfaces or text easier to understand, use or change within the chosen approach.
 
 ## Review and ship
 
