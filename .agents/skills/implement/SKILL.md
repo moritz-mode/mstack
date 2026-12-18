@@ -5,7 +5,7 @@ description: Use when the user wants an agreed feature, fix, test, eval or backg
 
 # Implement
 
-Implement the spec, Linear issue, or fix following the repo's conventions and flow (`AGENTS.md` in the target repository, if present). Work test-first on logic, fixes, and evals at real seams (see the failing case fail, then pass); show screenshots on UI slices.
+Implement the spec, Linear issue, or fix following the repo's conventions and flow (`AGENTS.md` in the target repository, if present). Keep each rule in one place in production code. Make mistakes impossible by design where you can. Show screenshots on UI slices.
 
 ## Thread-wide scope
 
@@ -17,7 +17,7 @@ Implement the spec, Linear issue, or fix following the repo's conventions and fl
 
 - **Intended behavior first.** Before calling something a bug or changing tests, goldens, or customer-visible outputs (prices, totals, exports, documents), check accepted ADRs, docs, and standards and cite them. A change to what customers receive needs a cited source or the user's OK.
 - For a reported bug, use the target repository’s `TRIAGE.md` if available and authorized. Ask for the guide if needed; don’t guess the environment.
-- **Remove the class, not the case.** Fix the structural cause (delete the dead path, give state one owner, narrow the type) instead of patching symptoms with special cases, flags, timers, or fallbacks. Every fix ships the check that would have caught it (lint rule, type, boundary, or test).
+- **Remove the class, not the case.** Fix the structural cause (delete the dead path, give state one owner, narrow the type) instead of patching symptoms with special cases, flags, timers, or fallbacks. Verify the outcome. Keep a test only if it catches a consequential mistake the design still allows. Test what the caller observes, not how the code works.
 - **General case & durable scale.** Never overfit a schema, prompt, skill, or test to one project or demo. User-input-sized work must always complete (never cap it; use durable workflows such as Vercel Workflows when work outlasts a request). Give each suspected root cause its own subagent when available and authorized.
 - **Prefactor & delete as you go.** Clean up the surrounding path and remove superseded code, comments, and docs in the same PR — leave no shims or extended workarounds. Upgrade runtimes/deps when it improves the codebase cleanly without breaking things.
 
