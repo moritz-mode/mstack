@@ -13,7 +13,11 @@ Check who’s already working on the problem and what the user decided most rece
 
 Split only work that can proceed independently. Give each owner the outcome, constraints, evidence to bring back and what others depend on. If two changes need the same decision, settle it once before they diverge.
 
+**Before waiting, ask what actually depends on the pending result.** The current owner keeps testing and making small fixes. As coordinator, pass on what’s stable, flag assumptions and start the next independent, authorized step now. If nothing can safely proceed, wait.
+
 ## Bring it back together
+
+Before integrating dependent work, check those assumptions against the verified result. Resolve failures or changed interfaces first. Required checks and release gates still apply.
 
 Check the result where the pieces meet. If one owner exports a file and another imports it, try importing the actual export. Two passing tests on different samples won’t tell you whether it works.
 
