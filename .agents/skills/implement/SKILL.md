@@ -32,6 +32,6 @@ Where compatible with the project:
 
 ## Verification & Done
 
-- Prefer changed test files plus CI over a full local check suite.
+- Run focused checks first. While they run, continue independent parts of the same task without changing what’s under test. If a run fails or stalls, isolate the cause before repeating a broad suite. Broaden coverage as risk or repository rules require. All required checks must pass on the final changes.
 - Review your own diff against the spec and affected callers. Use the target repository's `review` skill if it has one.
 - Done when every spec behavior holds end to end — including loading/empty/error-recovery, pagination, and permission states on UI slices, and every read/projection/export affected by a write or schema change — tests/types pass and review blockers are resolved. Stop here. Implementation alone does not authorize publishing or merging.
