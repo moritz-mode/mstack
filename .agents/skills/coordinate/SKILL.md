@@ -5,7 +5,9 @@ description: Use when work across people or agents needs one owner to see it thr
 
 # Coordinate
 
-What should be true for the user when everyone is done? Keep one person or agent accountable for checking that outcome. A handoff is not proof that the work is done.
+What should be true for the user when everyone is done? For multi-step work, delegate execution where useful and authorized. As coordinator, own the decisions and verify the evidence and combined outcome without redoing everyone’s work.
+
+Keep one short checklist visible in chat: what’s done, in progress and next. Check off only verified results. For blocked work, say why and what’s needed. On meaningful changes, update it in place if possible; otherwise share the latest snapshot, not a running log.
 
 ## Divide the work
 
