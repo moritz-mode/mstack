@@ -7,7 +7,7 @@ description: Use when work across people or agents needs one owner to see it thr
 
 What should be true for the user when everyone is done? For multi-step work, delegate execution where useful and authorized. As coordinator, own the decisions and verify the evidence and combined outcome without redoing everyone’s work.
 
-Keep one short checklist visible in chat: what’s done, in progress and next. Check off only verified results. For blocked work, say why and what’s needed. On meaningful changes, update it in place if possible; otherwise share the latest snapshot, not a running log.
+Keep one short checklist visible in chat: what’s done, in progress and next. Check off only verified results. For blocked work, say why and what’s needed. On meaningful changes, edit it in place if possible and still easy to find. Otherwise include the current snapshot in the next substantive reply, not a separate ping or running log.
 
 ## Divide the work
 
