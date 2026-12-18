@@ -12,12 +12,13 @@ Check existing work first. If building or verification remains, start with [impl
 
 ## Opening & body
 
-- Follow the target repository's PR template and commit conventions (`.github/PULL_REQUEST_TEMPLATE.md` and `AGENTS.md` when present). The template sets section names, order and any ratings.
-- Review your own diff before opening. Use the target repository's `review` skill if it has one.
-- First explain in plain English what fails or is missing, who it affects and what changes for them. For internal work, say what the reader can now see or do.
-- Follow with evidence: implementation details and the exact test or command that failed before and passes now. Add a diagram or diff only if it helps. One paragraph is enough for a small fix; delete unused template sections.
-- **Media in Artifacts:** Visible UI changes require before/after screenshots (shoot before on `main`) plus a <30s recording when screenshots cannot show a multi-step flow. Use only verified synthetic, public-safe local/dev state; otherwise give safe text evidence instead. Docs-, skill-, or tooling-only PRs need no media.
-- **Links:** List related issues that are safe to share and distinguish closing work from partial work.
+Follow the repository’s commit conventions and PR template (`AGENTS.md` and `.github/PULL_REQUEST_TEMPLATE.md` when present). The template sets the format, section order and ratings. Review your diff before opening, using the repository’s `review` skill if available.
+
+Describe the current outcome, not the work log. Lead with who sees what change using one concrete before-and-after example. Give the strongest evidence and say what remains uncertain. For a regression, show the same case failing before and passing now.
+
+A short paragraph can cover a small change. For a large diff, link to the best place to start reviewing rather than listing files. Link only safe-to-share issues and distinguish what this PR closes from partial progress.
+
+For visible UI changes, capture screenshots before (on `main`) and after. Add a recording under 30 seconds if screenshots miss a multi-step flow. Use only verified synthetic, public-safe local or dev state; otherwise give safe text evidence instead.
 
 ## Keeping it green (babysit rounds)
 
@@ -26,7 +27,7 @@ Work in rounds once the required checks and reviews report on the head commit �
 1. **Inspect:** Check failing checks (`gh pr checks`), unanswered review threads, and conflicts (report them).
 2. **Triage red checks:** If the failure is unrelated, rerun once only if authorized; a second failure or unexplained red check is **handed off**, never called green. For failures caused by the change, read failing logs, reproduce locally, and fix the root cause.
 3. **Answer reviews:** Verify every comment against code first (bots can be wrong). Fix the class of bug, reply with evidence if disagreeing, or link a follow-up. Resolve implementation feedback yourself. If a reviewer proposes changing the agreed outcome or taking on new risk, explain the trade-off and recommend a course of action before proceeding.
-4. **Bundle & wait:** If fixes are needed, push one conventional commit per round, reply `Fixed in <sha>: <how>` on each addressed thread, refresh the PR body, and wait. On GitHub, use `gh pr checks <number> --watch` where appropriate.
+4. **Bundle & wait:** If fixes are needed, push one conventional commit per round and reply `Fixed in <sha>: <how>` on each addressed thread. Replace stale claims and evidence in the PR body instead of appending commit, rebase or test histories. Checks live in CI, fixes in review replies. Wait for the round to settle. On GitHub, use `gh pr checks <number> --watch` where appropriate.
 
 **GitHub quota is shared:** before looping over runs or PRs state the call budget and fetch jobs once per run.
 
