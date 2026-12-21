@@ -19,8 +19,8 @@ Rough subjective estimates, not benchmarks or measured spend. Traits: 1–5 (5 s
 | GPT Sol (`openai/gpt-6.2-sol`) | 3 | 5 | 5 | 2 | 5 | `$$$` |
 | GPT Terra (`openai/gpt-6.1-terra`) | 3 | 5 | 3 | 2 | 5 | `$$` |
 | Claude Fable (`anthropic/claude-fable-5-2`) | 5 | 5 | 5 | 5 | 2 | `$$$$$` |
-| Claude Opus (`anthropic/claude-opus-5-5`) | 5 | 5 | 4 | 5 | 3 | `$$$$` |
-| Claude Sonnet (`anthropic/claude-sonnet-5-5`) | 3 | 5 | 4 | 4 | 5 | `$$$` |
+| Claude Opus (`anthropic/claude-opus-5-6`) | 5 | 5 | 4 | 5 | 3 | `$$$$` |
+| Claude Sonnet (`anthropic/claude-sonnet-5-6`) | 4 | 5 | 4 | 4 | 5 | `$$$` |
 | Gemini Neon (`google/gemini-4-neon`) | 5 | 3 | 3 | 5 | 3 | `$$$$` |
 | Gemini Hydrogen (`google/gemini-4-hydrogen`) | 3 | 3 | 3 | 3 | 5 | `$$` |
 | GPT Luna (`openai/gpt-6-luna`) | 1 | 3 | 2 | 1 | 5 | `$` |
