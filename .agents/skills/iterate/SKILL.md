@@ -5,29 +5,15 @@ description: Use when the right result for a screen, prompt, rule or export is e
 
 # Iterate
 
-Shape a solution together in the tightest real feedback loop — seconds per turn instead of upfront specs or slow full suites — then harden and prepare one clean PR on sign-off. For a settled spec, use `implement`.
+Shape a solution together in the tightest real feedback loop, seconds per turn, then harden it into one clean PR on sign-off. For a settled spec, use [implement](../implement/SKILL.md).
 
-## Loop rules
-
-- **Baseline on real data first.** Establish a concrete starting point against real inputs (seeded DB, real fixture, or live screen) before editing.
-- **Stage edge cases quietly, not just the happy path.** Seed realistic edge cases into the local dev DB or fixture set (empty, long/overflowing text, missing values, locked/error/boundary states, scale) and verify your change against them before pinging. Keep prep additive and in the background (separate records/projects, no DB resets, no server restarts, no mutating what the user is actively viewing) so they can test undisturbed in the foreground. Never touch production data.
-- **Keep turns fast and small.** One focused change per turn; skip full builds and broad test suites between tweaks unless something breaks types or the harness. Reply in 1–3 lines: what changed, the before/after delta, safe preview links to the happy path and seeded edge cases, and what to judge next.
-- **Check data before blaming code.** When a value, match, or row looks wrong, inspect the actual DB, API, or input first.
-- **Guard scope.** If feedback opens a second subsystem or a second PR's worth of work, name the split and ask whether to ship the current slice first.
-
-## UI / UX
-
-- If available, read the target repository’s `AGENTS.md` for UI rules, local fixtures and screenshots.
-- When a preview is authorized, verify the happy path and your seeded edge cases through the preview URL before pinging.
-- **Make every UI ping a one-click walkthrough:** when available, include the app link (preview URL + preview title) and direct deep links to the happy path plus each seeded edge case (labeled with what to check at each link).
-- Keep Vite HMR and the user's session intact (~1–2 s updates, open sheets/drawers stay open); never restart the dev server or switch to a static build while iterating unless HMR itself is broken.
-
-## Code, prompts, and exports
-
-- Anchor on 1–3 real reference cases plus targeted edge cases (seeded record, local fixture, export file, or API payload) with the smallest executable harness — a single test file, focused eval slice, or disposable runner.
-- Run that compact mix per LLM/eval turn to keep latency and cost low; report compact before/after deltas (outputs, scores, timing) and surface edge-case regressions immediately.
-- Keep scratch runners, ad-hoc fixtures, and one-off seed scripts disposable — never commit them. Promote a case into a real repo test or eval only when it protects a real invariant or regression and fits the existing suite cleanly; never leave weird or redundant tests behind.
+- **Start from real data.** Pick one to three real cases (a live screen, record, fixture or export) and show the starting point before editing. When a value looks wrong, check the data before blaming the code.
+- **Stage edge cases quietly.** Add empty, long, missing, locked and error states to local dev data and check them before you ping. Use separate records. Don’t reset the database, restart the server or change what the user is looking at. Never touch production data.
+- **One focused change per turn.** Skip full builds and broad suites between tweaks. Reply in one to three lines: what changed, before and after, and what to judge next.
+- **Make every UI ping one click.** Check the preview yourself, then link straight to the happy path and each edge case, labeled with what to look for. Keep hot reload and the user’s open session intact.
+- **For prompts and exports,** run the smallest harness over the same few cases each turn and report what got better or worse.
+- **Guard scope.** If feedback opens a second PR’s worth of work, name the split and ask whether to ship the current slice first.
 
 ## Done
 
-On sign-off, run the relevant checks and tests, remove your temporary seed/fixture/scratch files, confirm `git status` and the diff contain only intentional product code and worthwhile tests, and use [submit](../submit/SKILL.md) for one clean PR if authorized. Merge only when asked (`land`).
+On sign-off, run the relevant checks and remove temporary data, fixtures and scripts. Keep a case as a test only if it protects against a real regression. Then use [submit](../submit/SKILL.md) for one clean PR.
