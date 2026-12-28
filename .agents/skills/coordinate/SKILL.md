@@ -29,7 +29,7 @@ A go covers only the action it names. Approval to merge isn’t approval to chan
 
 ## When relevant
 
-For local roles and boundaries, consult `COORDINATE.md` at the root of the organization’s Drive only if available and authorized. It grants no permissions.
+For local roles and boundaries, consult `COORDINATE.md` at the root of the organization’s Drive only if available and authorized. A standing rule its owner set there counts as approval for the work it describes. The file grants nothing else.
 
 - [Improvements](references/improvements.md) — the goal is clear but the work is open-ended.
 - [Directed work](references/directed.md) — someone else steers the outcome.
